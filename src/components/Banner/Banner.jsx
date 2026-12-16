@@ -65,12 +65,11 @@ function Banner({ onEntranceComplete }) {
           <br />
           for{" "}
           <span>
-            your home
+            your home.
             <svg viewBox="0 0 320 20" aria-hidden="true">
               <path d="M3 16 Q126 -4 316 10 Q180 5 40 19" />
             </svg>
           </span>
-          .
         </h1>
         <p>Fix a leak, replace your windows or plan a remodel. Choose a service to see what you'll need for a quote.</p>
         <ul>
