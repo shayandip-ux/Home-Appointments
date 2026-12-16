@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { PiArticleBold, PiHouseBold, PiToolboxBold } from "react-icons/pi";
 import callIcon from "../../assets/call.png";
+import logo from "../../assets/home-appointments-logo.png";
 import "./Navbar.css";
 
 function Navbar() {
@@ -31,7 +32,7 @@ function Navbar() {
       <nav className="ha-navbar" aria-label="Main navigation">
         {/* Logo */}
         <a href="#home" className="ha-logo" onClick={closeMenu}>
-          <img src="src/assets/home-appointments-logo.png" alt="" className="ha-logo-icon" />
+          <img src={logo} alt="" className="ha-logo-icon" />
         </a>
 
         {/* Mobile Hamburger */}
