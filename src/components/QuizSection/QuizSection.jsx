@@ -43,13 +43,13 @@ function QuizSection({ aboutAnimationComplete = true }) {
       }, { rootMargin: "0px 0px -10% 0px" });
       observer.observe(section);
 
-      gsap.fromTo(section.querySelector(".quiz-background"), { yPercent: -16 }, {
-        yPercent: 0,
+      gsap.fromTo(section.querySelector(".quiz-background"), { yPercent: -12 }, {
+        yPercent: 12,
         ease: "none",
         scrollTrigger: {
           trigger: section,
           start: "top bottom",
-          end: "top top",
+          end: "bottom top",
           scrub: true,
         },
       });
