@@ -1,0 +1,596 @@
+/* =========================================
+   HEADER
+========================================= */
+
+.ha-header {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  background: transparent;
+  border: none;
+}
+
+.ha-navbar {
+  width: 100%;
+  max-width: 1850px;
+  min-height: 80px;
+  margin: 0 auto;
+  padding: 0 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.ha-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.ha-logo-icon {
+  width: 280px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.ha-logo-text {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  font-size: 27px;
+  letter-spacing: -1.2px;
+}
+
+.ha-logo-home {
+  font-weight: 800;
+  color: #673ab7;
+}
+
+.ha-logo-appointments {
+  font-weight: 500;
+  color: #242333;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.ha-nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 42px;
+}
+
+.ha-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ha-nav-links li {
+  margin: 0;
+  padding: 0;
+}
+
+.ha-nav-links a svg {
+  flex-shrink: 0;
+  font-size: 1.2em;
+}
+
+.ha-nav-links a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  vertical-align: middle;
+
+  color: #242333;
+  font-size: 16px;
+  font-weight: 600;
+
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: color 0.3s ease;
+}
+
+/* Navigation Hover */
+
+.ha-nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+
+  width: 0;
+  height: 2px;
+
+  background: #673ab7;
+  border-radius: 10px;
+
+  transition: width 0.3s ease;
+}
+
+.ha-nav-links a:hover {
+  color: #673ab7;
+}
+
+.ha-nav-links a:hover::after {
+  width: 100%;
+}
+
+/* =========================================
+   SERVICE PHONE
+========================================= */
+
+.ha-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: white;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: nowrap;
+  text-decoration: none;
+  text-shadow: 0 1px 4px #0e1b2c;
+}
+
+.ha-phone strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.ha-phone-icon {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  padding: 11px;
+  border-radius: 50%;
+  color: white;
+  background: #7135df;
+  box-shadow:
+    0 0 0 6px #7f53da40,
+    0 0 0 14px #7f53da1a;
+  transition:
+    background-color 350ms ease-in-out,
+    color 350ms ease-in-out;
+}
+
+.ha-phone-icon img {
+  width: 16px;
+  object-fit: contain;
+}
+
+.ha-phone:is(:hover, :focus-visible) .ha-phone-icon img {
+  filter: brightness(0);
+}
+
+.ha-phone:is(:hover, :focus-visible) .ha-phone-icon {
+  color: #0e1b2c;
+  background: #90da89;
+}
+
+@media (900px < width <= 1100px) {
+  .ha-phone {
+    gap: 10px;
+    font-size: 13px;
+  }
+  .ha-phone strong {
+    font-size: 14px;
+  }
+  .ha-phone-icon {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ha-phone-icon {
+    animation: ha-phone-pulse 2s ease-out infinite;
+  }
+}
+
+@keyframes ha-phone-pulse {
+  0% {
+    box-shadow:
+      0 0 0 0 #8750ff99,
+      0 0 0 0 #8750ff55;
+  }
+  50% {
+    box-shadow:
+      0 0 0 6px #8750ff55,
+      0 0 0 10px #8750ff30;
+  }
+  100% {
+    box-shadow:
+      0 0 0 10px #8750ff00,
+      0 0 0 15px #8750ff00;
+  }
+}
+
+/* =========================================
+   HAMBURGER BUTTON
+========================================= */
+
+.ha-menu-toggle {
+  display: none;
+
+  width: 46px;
+  height: 46px;
+  padding: 11px;
+
+  background: #f5f1ff;
+  border: 1px solid #e9dfff;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  transition: background 0.3s ease;
+}
+
+.ha-menu-toggle:hover {
+  background: #eee6ff;
+}
+
+.ha-menu-toggle span {
+  display: block;
+
+  width: 23px;
+  height: 2.5px;
+
+  background: #673ab7;
+  border-radius: 10px;
+
+  transition:
+    transform 0.35s ease,
+    opacity 0.25s ease,
+    width 0.3s ease;
+}
+
+/* Hamburger Active Animation */
+
+.ha-menu-toggle.active span:nth-child(1) {
+  transform: translateY(8.5px) rotate(45deg);
+}
+
+.ha-menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+  width: 0;
+}
+
+.ha-menu-toggle.active span:nth-child(3) {
+  transform: translateY(-8.5px) rotate(-45deg);
+}
+
+/* =========================================
+   MOBILE OVERLAY
+========================================= */
+
+.ha-menu-overlay {
+  display: none;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (width > 900px) {
+  .ha-navbar {
+    display: grid;
+    grid-template-columns: 1fr max-content 1fr;
+  }
+
+  .ha-nav-content {
+    display: contents;
+  }
+
+  .ha-nav-links {
+    position: relative;
+    align-self: start;
+    height: 79px;
+    padding-inline: 21px;
+    background: white;
+  }
+
+  .ha-nav-links::before,
+  .ha-nav-links::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 64px;
+    height: 79px;
+    background: white;
+    pointer-events: none;
+    clip-path: path("M0 0 H64 V79 H63 C49 79 40 71 36 57 L26 22 C22 8 13 0 0 0 Z");
+  }
+
+  .ha-nav-links::before {
+    right: calc(100% - 1px);
+    transform-origin: right;
+    transform: scaleX(var(--curve-scale, 1));
+  }
+
+  .ha-nav-links::after {
+    right: 1px;
+    transform-origin: right;
+    transform: scaleX(calc(-1 * var(--curve-scale, 1)));
+  }
+
+  .ha-logo {
+    min-width: 0;
+    max-width: 280px;
+  }
+
+  .ha-logo-icon {
+    width: 100%;
+  }
+
+  .ha-phone {
+    justify-self: end;
+  }
+}
+
+@media (900px < width <= 1100px) {
+  .ha-navbar {
+    --curve-scale: 0.55;
+  }
+
+  .ha-nav-links {
+    padding-inline: 10px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .ha-navbar {
+    padding: 0 35px;
+    min-height: 90px;
+    gap: 25px;
+  }
+
+  .ha-logo-text {
+    font-size: 24px;
+  }
+
+  .ha-nav-content {
+    gap: 25px;
+  }
+
+  .ha-nav-links {
+    gap: 25px;
+  }
+
+  .ha-nav-links a {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   TABLET & MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+  .ha-navbar {
+    min-height: 82px;
+    padding: 0 25px;
+  }
+
+  .ha-logo-text {
+    font-size: 23px;
+  }
+
+  .ha-menu-toggle {
+    display: flex;
+    position: relative;
+    z-index: 1002;
+  }
+
+  /* Navigation Panel */
+
+  .ha-nav-content {
+    position: absolute;
+    top: 100%;
+    right: 0;
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 0 28px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 25px;
+
+    background: #ffffff;
+
+    border-radius: 0 0 0 20px;
+
+    box-shadow: 0 20px 45px rgba(35, 20, 70, 0.12);
+
+    visibility: hidden;
+    opacity: 0;
+
+    transform: translateY(-15px);
+
+    pointer-events: none;
+
+    transition:
+      opacity 0.35s ease,
+      transform 0.35s ease,
+      visibility 0.35s ease;
+  }
+
+  .ha-nav-content.menu-open {
+    padding: 28px;
+
+    visibility: visible;
+    opacity: 1;
+
+    transform: translateY(0);
+
+    pointer-events: auto;
+  }
+
+  /* Navigation Links */
+
+  .ha-nav-links {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+
+  .ha-nav-links li {
+    border-bottom: 1px solid #f1edf8;
+  }
+
+  .ha-nav-links a {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    padding: 17px 5px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition:
+      color 0.3s ease,
+      padding-left 0.3s ease;
+  }
+
+  .ha-nav-links a::after {
+    display: none;
+  }
+
+  .ha-nav-links a:hover {
+    color: #673ab7;
+    padding-left: 12px;
+  }
+
+  /* Mobile CTA */
+
+  .ha-phone {
+    align-self: center;
+    color: #0e1b2c;
+    text-shadow: none;
+    margin-bottom: 5px;
+  }
+
+  /* Overlay */
+
+  .ha-menu-overlay {
+    display: block;
+
+    position: fixed;
+    inset: 82px 0 0;
+
+    background: rgba(24, 18, 42, 0.38);
+    backdrop-filter: blur(3px);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+      opacity 0.3s ease,
+      visibility 0.3s ease;
+
+    z-index: -1;
+  }
+
+  .ha-menu-overlay.show {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .ha-navbar {
+    min-height: 72px;
+    padding: 0 16px;
+  }
+
+  .ha-logo {
+    gap: 6px;
+  }
+
+  .ha-logo-text {
+    font-size: 20px;
+    letter-spacing: -0.8px;
+  }
+
+  .ha-menu-toggle {
+    width: 43px;
+    height: 43px;
+  }
+
+  .ha-nav-content {
+    max-width: 100%;
+    border-radius: 0 0 16px 16px;
+  }
+
+  .ha-nav-content.menu-open {
+    padding: 22px 20px;
+  }
+
+  .ha-menu-overlay {
+    top: 72px;
+  }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 350px) {
+  .ha-logo-text {
+    font-size: 17px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ha-phone-icon,
+  .ha-nav-content,
+  .ha-menu-toggle span,
+  .ha-nav-links a {
+    transition: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .ha-logo-icon {
+    width: 200px;
+  }
+}

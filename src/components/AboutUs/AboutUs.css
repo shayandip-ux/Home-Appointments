@@ -1,0 +1,428 @@
+.company {
+  width: min(88%, 1405px);
+  margin-inline: auto;
+  padding-block: clamp(48px, 6vw, 120px);
+  color: #0e1b2c;
+  container: company / inline-size;
+}
+
+@media (min-width: 1600px) {
+  .company {
+    margin-left: calc(50% - 675px);
+  }
+}
+
+.company-header {
+  display: grid;
+  grid-template-columns: 22% 1fr 42.2%;
+  column-gap: 1.5%;
+  min-height: 15cqw;
+  padding-bottom: 4cqw;
+}
+
+.company-title {
+  width: 97%;
+  justify-self: end;
+}
+.company-title svg {
+  width: 100%;
+}
+.company-line {
+  width: 100%;
+  height: 4.55cqw;
+  margin-top: 5.1cqw;
+  color: #aa91dc;
+}
+
+.company-header p {
+  margin-top: 2.7cqw;
+  font-size: clamp(15px, 1.32cqw, 20px);
+  line-height: 1.65;
+  text-align: justify;
+  color: #536074;
+}
+
+.company-header strong {
+  color: #181818;
+}
+
+.company-body {
+  display: grid;
+  grid-template-columns: 34fr 63.5fr;
+  column-gap: 2.5%;
+  align-items: start;
+}
+
+.company-info {
+  padding-left: 4px;
+}
+.company-stats {
+  display: grid;
+  gap: 0;
+}
+
+.company-stats li {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.45cqw, 35px);
+  color: #585858;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.company-stats svg {
+  width: clamp(40px, 3.7cqw, 52px);
+  height: auto;
+  flex: none;
+  color: #0e1b2c;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.company-stats strong {
+  display: block;
+  color: #0e1b2c;
+  font-size: clamp(34px, 3.2cqw, 45px);
+  font-weight: 900;
+  line-height: 1.05;
+  margin-bottom: 6px;
+}
+
+.company-call {
+  display: inline-flex;
+  align-items: center;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: clamp(30px, 3.3cqw, 46px);
+}
+
+.company-call span,
+.company-call svg {
+  background: #7f53da;
+  border-radius: 60px;
+}
+
+.company-call span {
+  padding: 19px 32px 19px 22px;
+}
+.company-call svg {
+  width: 55px;
+  height: 55px;
+  padding: 18px;
+  margin-left: -7px;
+}
+.company-call:is(:hover, :focus-visible) :is(span, svg) {
+  background: #6934c5;
+}
+
+.company-body img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.company-collage {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1.48;
+  width: 100%;
+  container-type: inline-size;
+}
+
+.company-sketch {
+  position: absolute;
+  top: 2%;
+  left: 4%;
+  width: 26%;
+  color: #7441cf;
+}
+
+.company-collage .company-project {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 65%;
+  height: 86%;
+}
+
+.company-collage .company-project:first-of-type {
+  z-index: 1;
+  inset: auto auto 0 0;
+  width: 48%;
+  height: 67%;
+}
+
+.company-collage .company-project > button {
+  height: 100%;
+  border-radius: clamp(16px, 4cqw, 38px);
+}
+
+.company-project:first-of-type > button {
+  box-shadow:
+    0 0 0 clamp(5px, 1.1cqw, 10px) white,
+    0 18px 38px #18213924;
+}
+
+.company-collage .company-project img {
+  height: 100%;
+  object-position: center 45%;
+}
+
+.company-project:last-of-type > button span {
+  left: auto;
+  right: 6%;
+}
+
+.company-collage figcaption {
+  position: absolute;
+  bottom: 1%;
+  right: 0;
+  width: 47%;
+  color: #536074;
+  font-size: clamp(13px, 1.8cqw, 16px);
+  line-height: 1.45;
+}
+
+@container company (max-width: 630px) {
+  .company-collage {
+    aspect-ratio: 1.13;
+  }
+  .company-collage .company-project {
+    height: 83%;
+    width: 68%;
+  }
+  .company-collage .company-project:first-of-type {
+    height: 64%;
+    width: 51%;
+  }
+  .company-sketch {
+    left: 0;
+    width: 28%;
+    top: 5%;
+  }
+  .company-collage figcaption {
+    top: calc(100% + 18px);
+    bottom: auto;
+    width: 100%;
+    text-align: center;
+  }
+  .company-collage {
+    margin-bottom: 58px;
+  }
+}
+
+@container (max-width: 1150px) {
+  .company-header {
+    grid-template-columns: 26% 1fr 50%;
+  }
+  .company-body {
+    grid-template-columns: 33fr 64.5fr;
+  }
+  .company-stats {
+    gap: 0;
+  }
+  .company-stats strong {
+    font-size: 36px;
+  }
+  .company-call span {
+    padding: 16px 20px;
+  }
+  .company-call svg {
+    width: 49px;
+    height: 49px;
+    padding: 15px;
+  }
+}
+
+@container (max-width: 860px) {
+  .company-header {
+    grid-template-columns: 34% 1fr;
+    gap: 20px;
+    padding-bottom: 32px;
+  }
+  .company-title {
+    justify-self: start;
+  }
+  .company-line {
+    display: none;
+  }
+  .company-header p {
+    margin: 0;
+    text-align: left;
+  }
+  .company-body {
+    grid-template-columns: 1fr;
+    gap: 32px 3%;
+  }
+  .company-info {
+    grid-column: 1 / -1;
+    display: contents;
+  }
+  .company-stats {
+    gap: 12px;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .company-stats li {
+    font-size: 14px;
+    gap: 12px;
+  }
+  .company-call {
+    grid-row: 3;
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin: 0;
+  }
+}
+
+@container (max-width: 630px) {
+  .company-header {
+    display: flex;
+    flex-direction: column;
+  }
+  .company-title {
+    width: min(78%, 265px);
+  }
+  .company-stats li {
+    flex-direction: column;
+    align-items: start;
+    font-size: 13px;
+  }
+  .company-stats strong {
+    font-size: clamp(24px, 7cqw, 34px);
+  }
+  .company-stats svg {
+    width: 34px;
+  }
+  .company-body {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+.company-title text {
+  fill: #7441cf;
+}
+.company-stats li div {
+  max-width: 20ch;
+  text-wrap: balance;
+}
+@container (min-width: 861px) {
+  .company-stats li {
+    padding-block: 1.9cqw;
+  }
+  .company-stats li:first-child {
+    padding-top: 0;
+  }
+  .company-stats li:last-child {
+    padding-bottom: 0;
+  }
+  .company-stats li + li {
+    border-top: 1px solid #dee3eb;
+  }
+  .company-stats {
+    max-width: 86%;
+  }
+}
+.company-call svg {
+  background: #7f53da;
+}
+.company-project > button {
+  display: block;
+  position: relative;
+  width: 100%;
+  border-radius: clamp(14px, 2cqw, 28px);
+  overflow: hidden;
+  cursor: pointer;
+}
+.company-project > button span {
+  position: absolute;
+  bottom: 6%;
+  left: 6%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 5px 5px 5px 18px;
+  border-radius: 50px;
+  font-weight: 700;
+  color: #0e1b2c;
+  background: white;
+}
+.company-project > button svg {
+  width: 33px;
+  height: 33px;
+  padding: 8px;
+  border-radius: 50%;
+  background: #abedaa;
+}
+.company-project > button:is(:hover, :focus-visible) svg {
+  background: #7441cf;
+  color: white;
+}
+.company-project dialog {
+  margin: auto;
+  width: min(90vw, 460px);
+  padding: clamp(18px, 4vw, 30px);
+  border-radius: 24px;
+  color: #0e1b2c;
+}
+.company-project dialog::backdrop {
+  background: #0e1b2ca6;
+}
+.company-project form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 900;
+  font-size: 22px;
+}
+.company-project form button {
+  cursor: pointer;
+  padding: 10px;
+}
+.company-project ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 16px 0 24px;
+}
+.company-project li + li {
+  margin-top: 12px;
+}
+.company-project li::marker {
+  color: #7441cf;
+}
+.company-project a {
+  color: #6934c5;
+  font-weight: 900;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .company-project img {
+    transition: transform 0.55s ease;
+  }
+  .company-project > button:hover img {
+    transform: scale(1.045);
+  }
+  .company-project svg,
+  .company-call span,
+  .company-call svg {
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+}
+@container (max-width: 460px) {
+  .company-project > button span {
+    font-size: 13px;
+    gap: 6px;
+    padding: 4px 4px 4px 10px;
+  }
+  .company-project > button svg {
+    width: 24px;
+    height: 24px;
+    padding: 5px;
+  }
+}

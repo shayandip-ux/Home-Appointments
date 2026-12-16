@@ -1,0 +1,236 @@
+About us code
+
+import { PiArrowRightBold } from "react-icons/pi";
+import { useLayoutEffect, useRef } from "react";
+import { gsap } from "gsap";
+import { RiHomeHeartLine } from "react-icons/ri";
+import aboutPhoto from "../../assets/about-us.png";
+import "./AboutUs.css";
+
+function AboutUs({ ready = true }) {
+  const sectionRef = useRef(null);
+
+  useLayoutEffect(() => {
+    const section = sectionRef.current;
+    const media = gsap.matchMedia();
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      const distance = Math.min(window.innerWidth * 0.1, 110);
+      const entrance = gsap.from([".about-photo", ".about-copy"], {
+        paused: true,
+        x: (index) => index === 0 ? -distance : distance,
+        autoAlpha: 0,
+        duration: 1.2,
+        ease: "power3.out",
+        clearProps: "transform,opacity,visibility",
+      });
+
+      if (!ready) return;
+      const observer = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        entrance.play();
+      });
+      observer.observe(section);
+      return () => observer.disconnect();
+    }, section);
+    return () => media.revert();
+  }, [ready]);
+
+  return (
+    <section ref={sectionRef} id="about-us" className="about-us" aria-labelledby="about-title">
+      <img
+        className="about-photo"
+        src={aboutPhoto}
+        width="1383"
+        height="1137"
+        alt="A homeowner and contractor reviewing plans and wood samples together"
+      />
+      <div className="about-copy">
+        <p className="about-badge">
+          <RiHomeHeartLine aria-hidden="true" /> About us
+        </p>
+        <h2 id="about-title">
+          A personal approach to <span>home improvement.</span>
+        </h2>
+        <p>
+          At HomeAppointments, we help homeowners find a screened local
+          contractor for their project.
+        </p>
+        <p>
+          We connect you with one contractor at a time. You can talk through
+          your plans, get a free quote and decide what works for you.
+        </p>
+        <details>
+          <summary>
+            How it works <PiArrowRightBold aria-hidden="true" />
+          </summary>
+          <ol>
+            <li>Tell us about your project.</li>
+            <li>Discuss your plans with a screened local contractor.</li>
+            <li>Review your free quote and decide whether to proceed.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+  );
+}
+
+export default AboutUs;
+
+
+
+.about-us {
+  overflow-x: clip;
+  display: grid;
+  grid-template-columns: 48.2% 41%;
+  gap: 3.5%;
+  max-width: 1700px;
+  margin-inline: auto;
+  padding: 0.75em 0 1.5em;
+  background: white;
+  color: #0b0e35;
+  font:
+    400 min(1vw, 20px)/1.26 Outfit,
+    Lato,
+    sans-serif;
+  margin-top: 100px;
+}
+
+.about-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.19;
+}
+
+.about-copy {
+  padding-top: 2.8em;
+}
+
+.about-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  width: fit-content;
+  padding: 0.25em 0.9em;
+  border-radius: 2em;
+  background: #90da892e;
+  font-size: max(14px, 1.2em);
+  font-weight: 700;
+  color: #000;
+}
+
+.about-badge svg {
+  color: #90da89;
+  font-size: 1.75em;
+  stroke-width: 0;
+}
+
+.about-us h2 {
+  margin: 0.25em 0 0.72em;
+  font-size: 2.6em;
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
+}
+
+.about-us h2 span {
+  display: block;
+  width: fit-content;
+  position: relative;
+  color: #8050df;
+}
+
+.about-us h2 span::after {
+  content: "";
+  position: absolute;
+  right: 2%;
+  top: 104%;
+  width: 49%;
+  height: 0.38em;
+  border-top: 0.13em solid #90da89;
+  border-radius: 50%;
+  transform: rotate(-2.5deg);
+}
+
+.about-copy > p:not(.about-badge),
+.about-copy ol {
+  font-size: max(16px, 1.2em);
+  letter-spacing: normal;
+  margin-top: 1em;
+}
+
+.about-copy > p:nth-of-type(2) {
+  max-width: 23em;
+}
+
+.about-copy summary {
+  display: flex;
+  align-items: center;
+  gap: 0.55em;
+  width: fit-content;
+  margin-top: 1.42em;
+  padding: 0.76em 1.16em;
+  border-radius: 14px;
+  color: white;
+  background: linear-gradient(120deg, #6500de, #5000d4);
+  cursor: pointer;
+  font-weight: 700;
+  font-size: max(17px, 1.2em);
+}
+
+.about-copy summary::-webkit-details-marker {
+  display: none;
+}
+.about-copy summary:hover {
+  background: #4900bb;
+}
+.about-copy summary:focus-visible {
+  outline: 3px solid #8050df;
+  outline-offset: 4px;
+}
+.about-copy [open] svg {
+  transform: rotate(90deg);
+}
+
+.about-copy ol {
+  list-style: decimal;
+  padding-left: 1.25em;
+  line-height: 1.5;
+}
+
+@media (min-width: 801px) and (max-width: 1000px) {
+  .about-photo {
+    align-self: center;
+  }
+  .about-copy {
+    padding-block: 2em;
+  }
+}
+
+@media (max-width: 800px) {
+  .about-us {
+    grid-template-columns: 100%;
+    gap: 20px;
+    max-width: 580px;
+    padding: 18px 5% 36px;
+    font-size: clamp(8px, 2vw, 12px);
+  }
+
+  .about-photo {
+    width: 106%;
+    max-width: none;
+    margin-left: -6%;
+    aspect-ratio: auto;
+  }
+
+  .about-copy {
+    padding: 0;
+  }
+  .about-us h2 {
+    font-size: min(7.8vw, 42px);
+    margin-top: 0.4em;
+  }
+  .about-copy > p:nth-of-type(2) {
+    max-width: none;
+  }
+}
