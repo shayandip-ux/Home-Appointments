@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { PiHouseLineBold } from "react-icons/pi";
@@ -9,6 +9,18 @@ gsap.registerPlugin(ScrollTrigger);
 
 function QuizSection({ aboutAnimationComplete = true }) {
   const sectionRef = useRef(null);
+  const [loadQuiz, setLoadQuiz] = useState(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      setLoadQuiz(true);
+    }, { rootMargin: "600px 0px" });
+
+    observer.observe(sectionRef.current);
+    return () => observer.disconnect();
+  }, []);
 
   useLayoutEffect(() => {
     const media = gsap.matchMedia();
@@ -81,7 +93,7 @@ function QuizSection({ aboutAnimationComplete = true }) {
         data-offset="0"
         data-autoscroll="no"
       />
-      <script async src="https://quiz.homeappointments.com/s/js_embed" />
+      {loadQuiz && <script async src="https://quiz.homeappointments.com/s/js_embed" />}
     </section>
   );
 }

@@ -34,11 +34,9 @@ function Banner({ onEntranceComplete }) {
     const media = gsap.matchMedia();
     media.add("(prefers-reduced-motion: no-preference)", () => {
       const items = intro.current.querySelectorAll(".banner-kicker, h1, p, li, .banner-rating, .banner-actions button");
-      gsap.set(items, { x: -Math.min(72, window.innerWidth * 0.1), autoAlpha: 0 });
-      const entrance = gsap.to(items, {
-        paused: true,
-        x: 0,
-        autoAlpha: 1,
+      gsap.from(items, {
+        x: -Math.min(72, window.innerWidth * 0.1),
+        autoAlpha: 0,
         duration: 0.85,
         stagger: 0.28,
         ease: "power3.out",
@@ -46,10 +44,6 @@ function Banner({ onEntranceComplete }) {
         onComplete: () => onEntranceComplete?.(true),
       });
 
-      const play = () => entrance.play();
-      if (document.readyState === "complete") play();
-      else window.addEventListener("load", play, { once: true });
-      return () => window.removeEventListener("load", play);
     });
     return () => media.revert();
   }, [onEntranceComplete]);
