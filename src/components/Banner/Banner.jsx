@@ -43,7 +43,6 @@ function Banner({ onEntranceComplete }) {
         clearProps: "transform,opacity,visibility",
         onComplete: () => onEntranceComplete?.(true),
       });
-
     });
     return () => media.revert();
   }, [onEntranceComplete]);
@@ -55,17 +54,15 @@ function Banner({ onEntranceComplete }) {
           <PiMapPinBold aria-hidden="true" /> Local home services
         </div>
         <h1 id="banner-title">
-          Find the right pro
-          <br />
-          for{" "}
+          Find the Right Home Improvement Contractor for{" "}
           <span>
-            your home.
+            Your Project
             <svg viewBox="0 0 320 20" aria-hidden="true">
               <path d="M3 16 Q126 -4 316 10 Q180 5 40 19" />
             </svg>
           </span>
         </h1>
-        <p>Fix a leak, replace your windows or plan a remodel. Choose a service to see what you'll need for a quote.</p>
+        <p>Meet with trusted pros and get quotes for your most important home projects</p>
         <ul>
           {["Screened local pros", "Free quotes", "	One-to-one matching"].map((point) => (
             <li key={point}>

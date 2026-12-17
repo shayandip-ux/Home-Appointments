@@ -32,16 +32,16 @@
 .banner-intro {
   position: relative;
   align-self: center;
-  width: min(90%, 850px);
+  width: min(90%, 840px);
   color: white;
   margin: 150px 0 0 min(100px, 10%);
 }
 
 .banner-intro h1 {
-  font-size: clamp(32px, 5.15vw, 100px);
+  font-size: clamp(32px, 5.15vw, 70px);
   font-weight: 900;
   letter-spacing: -0.035em;
-  line-height: 1.06;
+  line-height: 1.08;
 }
 
 .banner-intro p {
@@ -351,7 +351,7 @@
     margin-right: 7%;
   }
   .banner-intro h1 {
-    font-size: min(10vw, 54px);
+    font-size: min(8vw, 50px);
   }
   .banner-actions button {
     padding-left: 14px;
@@ -363,6 +363,9 @@
   .banner-kicker {
     font-size: 10px;
     margin-bottom: 12px;
+  }
+  .banner-intro h1 svg {
+    bottom: -0.5em;
   }
 }
 
