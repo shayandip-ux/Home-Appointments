@@ -153,7 +153,7 @@
     padding: 12px 15px;
   }
   .banner::before {
-    background: linear-gradient(180deg, #0e1b2c44, #0e1b2c6e 30vw, #0e1b2c 54vw);
+    background: linear-gradient(180deg, #0e1b2c44, #0e1b2c2b 30vw, #0e1b2c 54vw);
   }
 }
 

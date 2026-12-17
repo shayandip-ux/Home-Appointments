@@ -95,7 +95,7 @@ function HowItWorks() {
                 <span className="how-it-works-media" aria-hidden="true">
                   {image ? <img src={image} alt="" loading="lazy" /> : <PiImage />}
                 </span>
-                <span id={`how-it-works-step-${index + 1}`} className="how-it-works-detail" hidden={!isActive}>
+                <span id={`how-it-works-step-${index + 1}`} className="how-it-works-detail" aria-hidden={!isActive}>
                   <span className="how-it-works-number" aria-hidden="true">
                     0{index + 1}
                   </span>

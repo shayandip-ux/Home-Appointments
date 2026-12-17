@@ -1,6 +1,6 @@
 ﻿import { useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
-import { PiArrowUpRightBold, PiPlusBold, PiXBold } from "react-icons/pi";
+import { PiArrowRightBold, PiPlusBold, PiXBold } from "react-icons/pi";
 import roofing from "../../assets/about-first-right.avif";
 import flooring from "../../assets/about-second-right.png";
 import "./AboutUs.css";
@@ -156,7 +156,7 @@ function AboutUs({ ready = true, onEntranceComplete }) {
           </ul>
           <a className="company-call" href="tel:+17042534561">
             <span>Call Home Appointments</span>
-            <PiArrowUpRightBold aria-hidden="true" />
+            <PiArrowRightBold aria-hidden="true" />
           </a>
         </div>
         <figure className="company-collage">

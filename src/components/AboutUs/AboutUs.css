@@ -94,29 +94,32 @@
 .company-call {
   display: inline-flex;
   align-items: center;
+  gap: clamp(10px, 1.5cqw, 18px);
+  padding: 6px 6px 6px 22px;
+  border-radius: 50px;
+  background: #7441cf;
   color: white;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
   margin-top: clamp(30px, 3.3cqw, 46px);
 }
 
-.company-call span,
 .company-call svg {
-  background: #7f53da;
-  border-radius: 60px;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  padding: 10px;
+  border-radius: 50%;
+  background: white;
+  color: #6231bd;
+}
+.company-call:is(:hover, :focus-visible) {
+  background: #6934c5;
 }
 
-.company-call span {
-  padding: 19px 32px 19px 22px;
-}
-.company-call svg {
-  width: 55px;
-  height: 55px;
-  padding: 18px;
-  margin-left: -7px;
-}
-.company-call:is(:hover, :focus-visible) :is(span, svg) {
-  background: #6934c5;
+.company-call:focus-visible {
+  outline: 2px solid #6934c5;
+  outline-offset: 4px;
 }
 
 .company-body img {
@@ -228,14 +231,6 @@
   .company-stats strong {
     font-size: 36px;
   }
-  .company-call span {
-    padding: 16px 20px;
-  }
-  .company-call svg {
-    width: 49px;
-    height: 49px;
-    padding: 15px;
-  }
 }
 
 @container (max-width: 860px) {
@@ -328,9 +323,6 @@
     max-width: 86%;
   }
 }
-.company-call svg {
-  background: #7f53da;
-}
 .company-project > button {
   display: block;
   position: relative;
@@ -406,12 +398,32 @@
   .company-project > button:hover img {
     transform: scale(1.045);
   }
-  .company-project svg,
-  .company-call span,
-  .company-call svg {
+  .company-project svg {
     transition:
       background-color 0.3s ease,
       color 0.3s ease;
+  }
+
+  .company-call {
+    transition: background-color 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+  }
+
+  .company-call svg {
+    transition: transform 200ms ease;
+  }
+
+  .company-call:is(:hover, :focus-visible) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px #7441cf44;
+  }
+
+  .company-call:is(:hover, :focus-visible) svg {
+    transform: translateX(2px);
+  }
+
+  .company-call:active {
+    transform: translateY(0);
+    box-shadow: none;
   }
 }
 @container (max-width: 460px) {
