@@ -16,7 +16,7 @@
   padding-top: 112px;
   row-gap: clamp(32px, 4vw, 76px);
   border-radius: clamp(16px, 2vw, 32px);
-  background: #0e1b2c url("../../assets/banner-background.avif") center top / 100% auto no-repeat;
+  background: #0e1b2c url("../../assets/new-banner.png") center top / 100% auto no-repeat;
 }
 
 .banner::before {
