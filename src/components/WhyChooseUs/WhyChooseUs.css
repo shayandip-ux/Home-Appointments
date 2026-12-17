@@ -1,0 +1,183 @@
+﻿.why-choose-us {
+  --why-green: #abedaa;
+  container-type: inline-size;
+  width: min(94%, 1600px);
+  margin: 16px auto;
+  overflow: hidden;
+  border-radius: 16px;
+  color: #fff;
+  font-family: inherit;
+  background:
+    linear-gradient(90deg, #081c31 0%, #081c31e8 23%, #081c3170 47%, transparent 70%),
+    url("../../assets/why-choose-us-background.png") center / cover no-repeat,
+    #081c31;
+}
+
+.why-choose-us-inner {
+  padding: 3.7cqw 3.75cqw 4.35cqw;
+}
+
+.why-choose-us-intro {
+  width: 49%;
+  padding-inline: 0.7cqw;
+}
+
+.why-choose-us-intro h2 {
+  font-size: clamp(44px, 4.65cqw, 70px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.why-choose-us-intro h2 span {
+  color: var(--why-green);
+}
+
+.why-choose-us-underline {
+  display: block;
+  width: clamp(94px, 12.4cqw, 186px);
+  height: auto;
+  margin-block: 1.1cqw 0.6cqw;
+  fill: var(--why-green);
+}
+
+.why-choose-us-intro p {
+  font-size: clamp(18px, 1.85cqw, 25px);
+  font-weight: 400;
+  line-height: 1.45;
+  text-align: justify;
+}
+
+.why-choose-us-feature {
+  display: flex;
+  align-items: center;
+  gap: 2cqw;
+  width: 47%;
+  min-height: 12cqw;
+  margin-top: 1.8cqw;
+  padding: 1.35cqw 2.1cqw;
+  border-radius: 19px;
+  background: #e0d9fa;
+  color: #081c31;
+  font-size: clamp(21px, 2.15cqw, 30px);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.why-choose-us-feature svg {
+  width: 6cqw;
+  height: 6cqw;
+  flex: none;
+  color: #7f53da;
+}
+
+.why-choose-us-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5cqw;
+  width: 78%;
+  margin-top: 2.7cqw;
+}
+
+.why-choose-us-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 1.45cqw;
+  min-height: 8.75cqw;
+  padding: 0.8cqw 1.55cqw;
+  border: 1px solid #ffffffcc;
+  border-radius: 19px;
+  background: linear-gradient(145deg, #152d40ed, #081c31f5);
+  font-size: clamp(16px, 1.66cqw, 20px);
+  font-weight: 700;
+  line-height: 1.06;
+}
+
+.why-choose-us-benefits img {
+  width: 4cqw;
+  height: auto;
+  flex: none;
+}
+
+@media (min-width: 1024px) {
+  .why-choose-us {
+    display: grid;
+    align-content: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+    border-radius: 0;
+  }
+}
+
+@container (max-width: 1000px) {
+  .why-choose-us-intro,
+  .why-choose-us-feature {
+    width: 62%;
+  }
+
+  .why-choose-us-benefits {
+    width: 100%;
+  }
+
+  .why-choose-us-benefits li {
+    min-height: 96px;
+  }
+}
+
+@container (max-width: 650px) {
+  .why-choose-us-inner {
+    padding: 26px 18px;
+  }
+
+  .why-choose-us-intro,
+  .why-choose-us-feature {
+    width: 100%;
+  }
+
+  .why-choose-us-intro h2 {
+    font-size: clamp(32px, 8cqw, 48px);
+  }
+
+  .why-choose-us-underline {
+    margin-block: 12px 8px;
+  }
+
+  .why-choose-us-feature {
+    gap: 14px;
+    margin-top: 22px;
+    padding: 16px;
+    font-size: 20px;
+  }
+
+  .why-choose-us-feature svg {
+    width: 42px;
+    height: 42px;
+  }
+
+  .why-choose-us-benefits {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+  .why-choose-us-benefits li {
+    gap: 14px;
+    min-height: 0;
+    padding: 14px;
+    line-height: 1.25;
+  }
+
+  .why-choose-us-benefits img {
+    width: 40px;
+  }
+}
+
+@media (max-width: 700px) {
+  .why-choose-us {
+    background-image: linear-gradient(170deg, #081c31de 0%, #081c31ed 55%, #081c31 100%), url("../../assets/why-choose-us-background.png");
+    background-position:
+      center,
+      65% center;
+  }
+}

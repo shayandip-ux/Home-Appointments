@@ -1,0 +1,135 @@
+﻿.contractor {
+  display: grid;
+  grid-template-columns: 38% minmax(0, 1fr);
+  align-items: center;
+  width: min(97%, 1660px);
+  min-height: clamp(310px, 26.85vw, 452px);
+  margin: clamp(80px, 10vw, 160px) auto;
+  border-radius: clamp(24px, 3vw, 50px);
+  background: #f2edfc;
+  color: #0e1b2c;
+}
+
+.contractor-visual {
+  position: relative;
+  isolation: isolate;
+  align-self: stretch;
+  min-height: 100%;
+}
+
+.contractor-visual::before {
+  position: absolute;
+  inset: 50% auto auto 52%;
+  width: min(68%, 406px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -46%);
+  border-radius: 50%;
+  background: #d4f4e0;
+  content: "";
+}
+
+.contractor-visual img {
+  position: absolute;
+  inset: 50% auto auto 53%;
+  width: min(71%, 424px);
+  aspect-ratio: 4 / 5;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  object-position: center top;
+  margin-top: -40px;
+}
+
+.contractor-content {
+  padding: clamp(28px, 3vw, 52px) clamp(22px, 5.4vw, 92px) clamp(30px, 3.8vw, 64px) clamp(12px, 1.2vw, 20px);
+}
+
+.contractor h2 {
+  font-size: clamp(34px, 4vw, 70px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.contractor h2 span {
+  color: #7441cf;
+}
+
+.contractor-content p {
+  margin-top: clamp(16px, 1.4vw, 24px);
+  font-size: clamp(16px, 1.2vw, 19px);
+  line-height: 1.55;
+}
+
+.contractor-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 100%;
+  margin-top: clamp(24px, 2.5vw, 42px);
+  padding: 6px 6px 6px 22px;
+  border-radius: 999px;
+  background: #693bc9;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.contractor-cta span {
+  display: grid;
+  width: 40px;
+  aspect-ratio: 1;
+  flex: none;
+  place-items: center;
+  border-radius: 50%;
+  background: #bcf7c7;
+  color: #0e1b2c;
+}
+
+.contractor-cta:is(:hover, :focus-visible) {
+  background: #5429a9;
+}
+
+.contractor-cta:focus-visible {
+  outline: 2px solid #5429a9;
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  .contractor {
+    grid-template-columns: minmax(0, 1fr);
+    width: min(92%, 540px);
+    text-align: center;
+  }
+
+  .contractor-visual {
+    width: min(74%, 250px);
+    min-height: 0;
+    aspect-ratio: 1.12;
+    margin-inline: auto;
+  }
+
+  .contractor-visual::before {
+    inset: auto 0 0;
+    width: 80%;
+    margin-inline: auto;
+    transform: none;
+  }
+
+  .contractor-visual img {
+    inset: auto 0 0;
+    width: 88%;
+    aspect-ratio: 1;
+    margin-inline: auto;
+    transform: none;
+  }
+
+  .contractor-content {
+    padding: 24px 16px 30px;
+  }
+
+  .contractor h2 {
+    font-size: clamp(28px, 7vw, 40px);
+  }
+}

@@ -411,10 +411,11 @@
   .ha-nav-content {
     position: absolute;
     top: 100%;
-    right: 0;
+    inset-inline: 12px;
 
-    width: 100%;
+    width: auto;
     max-width: 420px;
+    margin-inline: auto;
 
     padding: 0 28px;
 
@@ -495,7 +496,7 @@
   /* Mobile CTA */
 
   .ha-phone {
-    align-self: center;
+    /* align-self: center; */
     color: #0e1b2c;
     text-shadow: none;
     margin-bottom: 5px;

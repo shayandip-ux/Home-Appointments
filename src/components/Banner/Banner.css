@@ -1,7 +1,7 @@
 .hero {
   --gap: clamp(5px, 1vw, 16px);
   position: relative;
-  margin: var(--gap) var(--gap) 0;
+  /* margin: var(--gap) var(--gap) 0; */
 }
 
 .banner {
@@ -15,7 +15,7 @@
   min-height: min(54.7vw, 1100px);
   padding-top: 112px;
   row-gap: clamp(32px, 4vw, 76px);
-  border-radius: clamp(16px, 2vw, 32px);
+  /* border-radius: clamp(16px, 2vw, 32px); */
   background: #0e1b2c url("../../assets/new-banner.png") center top / 100% auto no-repeat;
 }
 
@@ -153,7 +153,7 @@
     padding: 12px 15px;
   }
   .banner::before {
-    background: linear-gradient(180deg, #0e1b2c44, #0e1b2cb3 30vw, #0e1b2c 54vw);
+    background: linear-gradient(180deg, #0e1b2c44, #0e1b2c6e 30vw, #0e1b2c 54vw);
   }
 }
 

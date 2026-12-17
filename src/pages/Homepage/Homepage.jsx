@@ -1,9 +1,14 @@
 import { useState } from 'react'
 import AboutUs from '../../components/AboutUs/AboutUs'
+import BackToTop from '../../components/BackToTop/BackToTop'
 import Banner from '../../components/Banner/Banner'
+import Contractor from '../../components/Contractor/Contractor'
+import Faq from '../../components/Faq/Faq'
+import Footer from '../../components/Footer/Footer'
 import HowItWorks from '../../components/HowItWorks/HowItWorks'
 import Navbar from '../../components/Navbar/Navbar'
 import QuizSection from '../../components/QuizSection/QuizSection'
+import Testimonial from '../../components/Testimonial/Testimonial'
 import WhyChooseUs from '../../components/WhyChooseUs/WhyChooseUs'
 
 function Homepage() {
@@ -20,6 +25,11 @@ function Homepage() {
       <QuizSection aboutAnimationComplete={aboutAnimationComplete} />
       <HowItWorks />
       <WhyChooseUs />
+      <Faq />
+      <Testimonial />
+      <Contractor />
+      <Footer />
+      <BackToTop />
     </>
   )
 }

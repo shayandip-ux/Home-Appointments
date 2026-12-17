@@ -55,7 +55,7 @@ function Banner({ onEntranceComplete }) {
   }, [onEntranceComplete]);
 
   return (
-    <section id="home" className="banner" aria-labelledby="banner-title">
+    <section id="home" className="banner" aria-labelledby="banner-title" tabIndex={-1}>
       <div ref={intro} className="banner-intro">
         <div className="banner-kicker">
           <PiMapPinBold aria-hidden="true" /> Local home services
