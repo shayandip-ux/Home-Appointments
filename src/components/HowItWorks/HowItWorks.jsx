@@ -1,23 +1,26 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { PiArrowRightBold, PiHouseLine, PiImage } from "react-icons/pi";
+import projectImage from "../../assets/how-it-works-1.png";
+import contractorImage from "../../assets/how-it-works-2.png";
+import quoteImage from "../../assets/how-it-works-3.png";
 import "./HowItWorks.css";
 
 const steps = [
   {
     title: "Tell us about your project",
     description: "Answer a few quick questions about your home and the work you need done.",
-    image: "src/assets/how-it-works-1.png",
+    image: projectImage,
   },
   {
     title: "Match with a local pro",
     description: "We connect you with one screened local contractor at a time.",
-    image: "src/assets/how-it-works-2.png",
+    image: contractorImage,
   },
   {
     title: "Get a free quote",
     description: "Your local pro will schedule a time to discuss your project and give you a free quote.",
-    image: "src/assets/how-it-works-3.png",
+    image: quoteImage,
   },
 ];
 
