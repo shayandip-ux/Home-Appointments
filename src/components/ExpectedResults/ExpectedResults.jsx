@@ -2,6 +2,9 @@ import "./ExpectedResults.css";
 import { useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { PiArrowRightBold } from "react-icons/pi";
+import productManagement from "../../assets/product-management.png";
+import guarantee from "../../assets/guarantee.png";
+import growth from "../../assets/growth.png";
 import expectedResultRight from "../../assets/expected-result-right.png";
 
 const results = [
@@ -9,19 +12,19 @@ const results = [
     id: 1,
     title: "QUANTITY",
     description: "The average contractor receives average of 5-50 high-quality leads per day.",
-    icon: "src/assets/product-management.png",
+    icon: productManagement,
   },
   {
     id: 2,
     title: "QUALITY",
     description: "Our contractors book 15-35% of valid leads into appointments.",
-    icon: "src/assets/guarantee.png",
+    icon: guarantee,
   },
   {
     id: 3,
     title: "SALES",
     description: "HomeAppointments™ Clients typically close 20%-50% of appointments set on our leads.",
-    icon: "src/assets/growth.png",
+    icon: growth,
   },
 ];
 

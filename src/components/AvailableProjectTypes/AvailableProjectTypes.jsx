@@ -1,55 +1,68 @@
 import { PiArrowRightBold } from "react-icons/pi";
 import { useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
+import roofIcon from "../../assets/roof.png";
+import roofProjectImage from "../../assets/rotate-image-1.png";
+import windowIcon from "../../assets/window.png";
+import windowProjectImage from "../../assets/windows.png";
+import sidingIcon from "../../assets/sidings.png";
+import sidingProjectImage from "../../assets/sidings-service.png";
+import bathIcon from "../../assets/bathtub.png";
+import bathProjectImage from "../../assets/bathroom-renovation.png";
+import solarIcon from "../../assets/energy.png";
+import solarProjectImage from "../../assets/rotate-image-7.png";
+import benefitsMoney from "../../assets/benifits-money.png";
+import benefitsMap from "../../assets/benifits-map.png";
+import benefitsHandMoney from "../../assets/benifits-hand-money.png";
 import "./AvailableProjectTypes.css";
 
 const projectTypes = [
   {
     id: 1,
     title: "ROOFING",
-    icon: "src/assets/roof.png",
-    image: "src/assets/rotate-image-1.png",
+    icon: roofIcon,
+    image: roofProjectImage,
   },
   {
     id: 2,
     title: "WINDOWS",
-    icon: "src/assets/window.png",
-    image: "src/assets/windows.png",
+    icon: windowIcon,
+    image: windowProjectImage,
   },
   {
     id: 3,
     title: "SIDING",
-    icon: "src/assets/sidings.png",
-    image: "src/assets/sidings-service.png",
+    icon: sidingIcon,
+    image: sidingProjectImage,
   },
   {
     id: 4,
     title: "BATHROOM REMODEL",
-    icon: "src/assets/bathtub.png",
-    image: "src/assets/bathroom-renovation.png",
+    icon: bathIcon,
+    image: bathProjectImage,
   },
   {
     id: 5,
     title: "SOLAR",
-    icon: "src/assets/energy.png",
-    image: "src/assets/rotate-image-7.png",
+    icon: solarIcon,
+    image: solarProjectImage,
   },
 ];
 
 const exclusiveBenefits = [
   {
     id: 1,
-    icon: "src/assets/benifits-money.png",
+    icon: benefitsMoney,
     description: "You only pay for homeowner leads in your targeted areas.",
   },
   {
     id: 2,
-    icon: "src/assets/benifits-map.png",
+    icon: benefitsMap,
     description: "You only get exclusive leads (not shared with 4+ contractors).",
   },
   {
     id: 3,
-    icon: "src/assets/benifits-hand-money.png",
+    icon: benefitsHandMoney,
     description: "You don’t pay for bad contact info, wrong trade, wrong location.",
   },
 ];

@@ -1,23 +1,27 @@
 import "./RoofingContractor.css";
+import roofingIcon from "../../assets/Roofing-icon.png";
+import roofingContractorOne from "../../assets/roofing-contractor-1.png";
+import roofingContractorTwo from "../../assets/roofing-contractor-2.png";
+import roofingContractorThree from "../../assets/roofing-contractor-3.png";
 
 const results = [
   {
     id: 1,
     label: "Total Revenue:",
     value: "$281,162",
-    icon: "src/assets/roofing-contractor-1.png",
+    icon: roofingContractorOne,
   },
   {
     id: 2,
     label: "Appointment Close Rate:",
     value: "31%",
-    icon: "src/assets/roofing-contractor-2.png",
+    icon: roofingContractorTwo,
   },
   {
     id: 3,
     label: "Marketing Cost Per Sale:",
     value: "5.4%",
-    icon: "src/assets/roofing-contractor-3.png",
+    icon: roofingContractorThree,
   },
 ];
 
@@ -45,7 +49,7 @@ function RoofingContractor() {
           {/* HOME ICON PLACEHOLDER */}
 
           <div className="roofing-home-icon">
-            <img src="src/assets/Roofing-icon.png" alt="Home" />
+            <img src={roofingIcon} alt="Home" />
           </div>
 
           <h3>Roofing Contractor in Seattle, WA</h3>

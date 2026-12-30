@@ -2,6 +2,8 @@ import "./Breadcrumb.css";
 import { useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { PiArrowRightBold } from "react-icons/pi";
+import clutch from "../../assets/clutch.png";
+import premium from "../../assets/premium.png";
 
 function Breadcrumb({ items = [] }) {
   const introRef = useRef(null);
@@ -67,14 +69,14 @@ function Breadcrumb({ items = [] }) {
           <div className="ha-trust-badges">
             {/* Clutch Badge */}
             <div className="ha-trust-item clutch-badge">
-              <img src="src/assets/clutch.png" alt="Clutch customer reviews" />
+              <img src={clutch} alt="Clutch customer reviews" />
             </div>
 
             <div className="ha-trust-divider"></div>
 
             {/* Premium Quality Badge */}
             <div className="ha-trust-item premium-image-badge">
-              <img src="src/assets/premium.png" alt="Guaranteed Premium Quality" />
+              <img src={premium} alt="Guaranteed Premium Quality" />
             </div>
 
             <div className="ha-trust-divider"></div>

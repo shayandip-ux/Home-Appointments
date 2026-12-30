@@ -1,22 +1,25 @@
 import { useEffect, useState } from "react";
 import { PiArrowRightBold } from "react-icons/pi";
+import appointmentImageOne from "../../assets/appointmentworks-1.png";
+import appointmentImageTwo from "../../assets/appointmentworks-2.png";
+import appointmentImageThree from "../../assets/appointmentworks-3.png";
 import "./AppointmentsWorks.css";
 
 const workSteps = [
   {
     id: 1,
     description: "HomeAppointments™ uses digital ads to target homeowners looking a local contractor.",
-    image: "/src/assets/appointmentworks-1.png",
+    image: appointmentImageOne,
   },
   {
     id: 2,
     description: "Homeowners fill out a survey including details about their home project.",
-    image: "/src/assets/appointmentworks-2.png",
+    image: appointmentImageTwo,
   },
   {
     id: 3,
     description: "HomeAppointments™ delivers each lead to one contractor by email, text, and into your CRM.",
-    image: "/src/assets/appointmentworks-3.png",
+    image: appointmentImageThree,
   },
 ];
 

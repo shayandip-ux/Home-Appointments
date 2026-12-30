@@ -2,18 +2,28 @@ import faqPhoto from "../../assets/siding.png";
 import faqOverlapPhoto from "../../assets/faq-1.png";
 import { useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
+import bathPlanet from "../../assets/01_BathPlanet.png";
+import homeRenew360 from "../../assets/02_HomeRenew360.png";
+import longRoofing from "../../assets/03_Long_Roofing.png";
+import hph from "../../assets/04_HPH.png";
+import solidState from "../../assets/05_Solid_State_Construction.png";
+import monumental from "../../assets/06_Monumental.png";
+import bordner from "../../assets/07_Bordner.png";
+import cMichael from "../../assets/08_C_Michael_Exteriors.png";
+import miller from "../../assets/09_Miller_Home_Renovations.png";
+import secondUsers from "../../assets/second-users.webp";
 import "./LeadGeneration.css";
 
 const partnerLogos = [
-  { id: 1, name: "Bath Planet", image: "src/assets/01_BathPlanet.png" },
-  { id: 2, name: "Home Renew 360", image: "src/assets/02_HomeRenew360.png" },
-  { id: 3, name: "Long Roofing", image: "src/assets/03_Long_Roofing.png" },
-  { id: 4, name: "HPH", image: "src/assets/04_HPH.png" },
-  { id: 5, name: "Solid State Construction", image: "src/assets/05_Solid_State_Construction.png" },
-  { id: 6, name: "Monumental Roofing", image: "src/assets/06_Monumental.png" },
-  { id: 7, name: "Bordner Home Improvement", image: "src/assets/07_Bordner.png" },
-  { id: 8, name: "C. Michael Exteriors", image: "src/assets/08_C_Michael_Exteriors.png" },
-  { id: 9, name: "Miller Home Renovations", image: "src/assets/09_Miller_Home_Renovations.png" },
+  { id: 1, name: "Bath Planet", image: bathPlanet },
+  { id: 2, name: "Home Renew 360", image: homeRenew360 },
+  { id: 3, name: "Long Roofing", image: longRoofing },
+  { id: 4, name: "HPH", image: hph },
+  { id: 5, name: "Solid State Construction", image: solidState },
+  { id: 6, name: "Monumental Roofing", image: monumental },
+  { id: 7, name: "Bordner Home Improvement", image: bordner },
+  { id: 8, name: "C. Michael Exteriors", image: cMichael },
+  { id: 9, name: "Miller Home Renovations", image: miller },
 ];
 
 function LeadGeneration() {
@@ -80,7 +90,7 @@ function LeadGeneration() {
 
             <div className="ha-clients-box">
               <div className="ha-client-avatars">
-                <img src="src/assets/second-users.webp" alt="Home improvement customers" />
+                <img src={secondUsers} alt="Home improvement customers" />
               </div>
 
               <div className="ha-client-info">

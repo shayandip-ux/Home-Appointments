@@ -1,4 +1,7 @@
 import { PiArrowUpRightBold } from "react-icons/pi";
+import salesGrowthOne from "../../assets/sales-growth-1.png";
+import salesGrowthTwo from "../../assets/sales-growth-2.png";
+import salesGrowthThree from "../../assets/sales-growth-3.png";
 import "./SalesGrowth.css";
 
 const growthSteps = [
@@ -6,19 +9,19 @@ const growthSteps = [
     id: "01",
     title: "Your Consultation Call",
     description: "On this brief call we’ll discuss your business objectives, how our solution works, and find out if our leads are a fit for you.",
-    image: "src/assets/sales-growth-1.png",
+    image: salesGrowthOne,
   },
   {
     id: "02",
     title: "Exclusive Leads",
     description: "Every lead you purchase from us is generated from a proven source with a track record of hitting target ROI expectations.",
-    image: "src/assets/sales-growth-2.png",
+    image: salesGrowthTwo,
   },
   {
     id: "03",
     title: "Customer Success",
     description: "We tailor your lead volume to match your growth potential. Clients typically 6-7 figures of additional monthly revenue.",
-    image: "src/assets/sales-growth-3.png",
+    image: salesGrowthThree,
   },
 ];
 

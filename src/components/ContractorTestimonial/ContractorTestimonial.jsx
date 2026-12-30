@@ -1,5 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { PiPlusBold, PiXBold, PiArrowLeftBold, PiArrowRightBold } from "react-icons/pi";
+import testimonialOne from "../../assets/testimonial-1.png";
+import testimonialTwo from "../../assets/testimonial-2.png";
+import testimonialThree from "../../assets/testimonial-3.png";
+import testimonialFour from "../../assets/testimonial-4.png";
 
 import "./ContractorTestimonial.css";
 
@@ -8,28 +12,28 @@ const testimonials = [
     id: 1,
     name: "Jeff B.",
     location: "Boston, MA",
-    image: "src/assets/testimonial-1.png",
+    image: testimonialOne,
     quote: "Closed $181K roofing and siding replacement job on 4th appointment.",
   },
   {
     id: 2,
     name: "Adam L.",
     location: "Connecticut",
-    image: "src/assets/testimonial-2.png",
+    image: testimonialTwo,
     quote: "Closed 2 large roof replacement jobs on 4 appointments.",
   },
   {
     id: 3,
     name: "John D.",
     location: "Maryland",
-    image: "src/assets/testimonial-3.png",
+    image: testimonialThree,
     quote: "Closed 11 jobs for over $205K in the first 8 weeks of working with HomeAppointments.",
   },
   {
     id: 4,
     name: "Albert V.",
     location: "San Antonio, TX",
-    image: "src/assets/testimonial-4.png",
+    image: testimonialFour,
     quote: "Closed 3 roof replacement jobs on 4 appointments. 1 job led to 6 additional contracts on the same street in one month.",
   },
 ];

@@ -1,6 +1,9 @@
 import { PiArrowRightBold } from "react-icons/pi";
 import { useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
+import weGrowIconOne from "../../assets/we-grow-icon-1.png";
+import weGrowIconTwo from "../../assets/we-grow-icon-2.png";
+import weGrowIconThree from "../../assets/we-grow-icon-3.png";
 import "./WeGrow.css";
 
 const growthPoints = [
@@ -8,19 +11,19 @@ const growthPoints = [
     id: 1,
     title: "Customer Success",
     description: "Your customer success manager stays in touch with you to continuously align our solution with your business needs.",
-    icon: "src/assets/we-grow-icon-1.png",
+    icon: weGrowIconOne,
   },
   {
     id: 2,
     title: "Growth Partner",
     description: "As your strategic growth partner, we continuously audit your results and make adjustments based on data.",
-    icon: "src/assets/we-grow-icon-2.png",
+    icon: weGrowIconTwo,
   },
   {
     id: 3,
     title: "Pay For Performance",
     description: "No management fees. No spending money on Facebook or Google Ads. You only pay for high-intent leads.",
-    icon: "src/assets/we-grow-icon-3.png",
+    icon: weGrowIconThree,
   },
 ];
 
