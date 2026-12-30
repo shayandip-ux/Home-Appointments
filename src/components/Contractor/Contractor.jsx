@@ -12,7 +12,7 @@ function Contractor() {
       <div className="contractor-content">
         <h2 id="contractor-title">Are you a home improvement or <span>service pro?</span></h2>
         <p>Join our network of local home service professionals.</p>
-        <a href="tel:+17042534561" className="contractor-cta">
+        <a href="/contractor" className="contractor-cta">
           I’m a contractor<span><PiArrowRightBold aria-hidden="true" /></span>
         </a>
       </div>

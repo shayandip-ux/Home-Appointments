@@ -1,0 +1,448 @@
+/* =========================================
+   HOME ABOUT SECTION
+========================================= */
+
+.ha-about-section {
+  width: 100%;
+  padding: 100px 0;
+  font-family: inherit;
+  color: #101828;
+  overflow: hidden;
+}
+
+.ha-about-container {
+  width: min(100% - 100px, 1600px);
+  margin: 0 auto;
+}
+
+/* =========================================
+   TOP SECTION
+========================================= */
+
+.ha-about-top {
+  display: grid;
+  grid-template-columns: 0.85fr 1.6fr;
+  gap: 70px;
+  margin-bottom: 85px;
+}
+
+/* LEFT STATISTICS */
+
+.ha-about-stats {
+  border-right: 1px solid #d5d3ca;
+  padding-right: 0;
+}
+
+.ha-years-box h2 {
+  margin: 0;
+  font-size: clamp(75px, 8vw, 120px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -5px;
+  color: #080808;
+}
+
+.ha-years-box h2 span {
+  font-size: 0.7em;
+}
+
+.ha-years-box p {
+  margin: 12px 0 35px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #111;
+}
+
+.ha-stats-divider {
+  width: 100%;
+  height: 1px;
+  background: #d5d3ca;
+  margin-bottom: 30px;
+}
+
+/* HAPPY CLIENTS */
+
+.ha-clients-box {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.ha-client-avatars {
+  display: flex;
+  align-items: center;
+}
+
+.ha-client-avatars img {
+  width: 160px;
+  height: auto;
+  object-fit: contain;
+}
+
+.ha-client-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ha-client-info strong {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.ha-client-info span {
+  font-size: 18px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* =========================================
+   ABOUT CONTENT
+========================================= */
+
+.ha-about-intro {
+  padding-top: 8px;
+}
+
+.ha-about-intro h2 {
+  max-width: 1020px;
+  margin: 0 0 18px;
+  font-size: clamp(38px, 4.4vw, 60px);
+  font-weight: 900;
+  line-height: 1.17;
+  letter-spacing: -0.035em;
+  color: #111827;
+}
+
+.ha-about-intro h2 span {
+  color: #7135df;
+}
+
+.ha-about-intro p {
+  max-width: 780px;
+  margin: 0 0 22px;
+  color: #77766f;
+  font-size: clamp(16px, 1.2vw, 20px);
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+/* BUTTON */
+
+.ha-about-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  background: #111827;
+  color: #ffffff;
+  padding: 0 18px 0 0;
+  min-height: 60px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.ha-about-btn-arrow {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #7135df;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.ha-about-btn:hover {
+  background: #7135df;
+}
+
+/* =========================================
+   BOTTOM SECTION
+========================================= */
+
+.ha-about-bottom {
+  position: relative;
+  isolation: isolate;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 65px;
+  align-items: stretch;
+  padding: clamp(40px, 5vw, 80px) clamp(20px, 6vw, 100px);
+  background: #0e1b2c url("../../assets/lead-generation.png") center / cover no-repeat;
+}
+
+.ha-about-bottom::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(270deg, #0e1b2cf5, #0e1b2cd9 38%, #0e1b2c99 52%, transparent 72%), linear-gradient(transparent 62%, #0e1b2c);
+}
+
+/* =========================================
+   PARTNER LOGO GRID - 3 X 3
+========================================= */
+
+.ha-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  padding: clamp(10px, 1.2vw, 18px);
+  border-radius: clamp(18px, 2vw, 32px);
+  background: #ffffff;
+  box-shadow:
+    0 0 0 1px #ffffffb3,
+    0 0 0 clamp(5px, 0.65vw, 12px) #d8caff45,
+    0 24px 64px #080e2259;
+}
+
+.ha-partner-card {
+  min-width: 0;
+  min-height: 230px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #d5d3ca;
+  border-bottom: 1px solid #d5d3ca;
+  transition: background 0.3s ease;
+}
+
+.ha-partner-card:nth-child(3n) {
+  border-right: 0;
+}
+
+.ha-partner-card:nth-child(n + 7) {
+  border-bottom: 0;
+}
+
+.ha-partner-card:hover {
+  background: #f1edfc;
+}
+
+.ha-partner-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 190px;
+  max-height: 110px;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* =========================================
+   RIGHT IMAGE GRID
+   12 IMAGES - 4 COLUMNS X 3 ROWS
+========================================= */
+
+.ha-about-image {
+  position: relative;
+  width: 100%;
+  min-height: 710px;
+  margin: 0;
+  aspect-ratio: 0.98;
+}
+
+.ha-about-image img {
+  position: absolute;
+  border-radius: clamp(16px, 2.6vw, 34px);
+  object-fit: cover;
+}
+
+.ha-about-photo-main {
+  inset: 0 0 auto auto;
+  width: 74%;
+  height: 84%;
+  object-position: center 42%;
+}
+
+.ha-about-photo-overlap {
+  inset: auto auto 0 0;
+  width: 53%;
+  height: 54%;
+  border: clamp(5px, 0.65vw, 10px) solid white;
+  box-shadow: 0 16px 32px #0e1b2c24;
+  object-position: center 55%;
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1366px) {
+  .ha-about-container {
+    width: calc(100% - 80px);
+  }
+
+  .ha-about-top {
+    gap: 50px;
+  }
+
+  .ha-about-bottom {
+    gap: 45px;
+  }
+
+  .ha-partner-card {
+    min-height: 180px;
+    padding: 16px;
+  }
+
+  .ha-about-image {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 1279px) {
+  .ha-about-bottom::before {
+    background: linear-gradient(180deg, #0e1b2cf2, #0e1b2c99 55%, #0e1b2c);
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .ha-about-section {
+    padding: 75px 0;
+  }
+
+  .ha-about-container {
+    width: calc(100% - 50px);
+  }
+
+  .ha-about-top {
+    grid-template-columns: 0.8fr 1.5fr;
+    gap: 35px;
+    margin-bottom: 60px;
+  }
+
+  .ha-about-stats {
+    padding-right: 25px;
+  }
+
+  .ha-years-box h2 {
+    font-size: 75px;
+  }
+
+  .ha-about-intro h2 {
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.2;
+  }
+
+  .ha-about-bottom {
+    grid-template-columns: 1fr 0.9fr;
+    gap: 25px;
+  }
+
+  .ha-partner-card {
+    min-height: 145px;
+    padding: 12px;
+  }
+
+  .ha-about-image {
+    min-height: 0;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+  .ha-about-section {
+    padding: 55px 0;
+  }
+
+  .ha-about-container {
+    width: calc(100% - 36px);
+  }
+
+  .ha-about-top {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-bottom: 45px;
+  }
+
+  .ha-about-stats {
+    padding-right: 0;
+    border-right: none;
+  }
+
+  .ha-years-box h2 {
+    font-size: 85px;
+  }
+
+  .ha-about-intro {
+    padding-top: 0;
+  }
+
+  .ha-about-intro h2 {
+    font-size: clamp(28px, 6vw, 42px);
+  }
+
+  .ha-about-intro p {
+    font-size: 16px;
+  }
+
+  .ha-about-bottom {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .ha-services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .ha-partner-card {
+    min-height: 115px;
+    padding: 10px;
+  }
+
+  .ha-about-image {
+    min-height: 0;
+    aspect-ratio: 1.18;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+  .ha-about-container {
+    width: calc(100% - 30px);
+  }
+
+  .ha-years-box h2 {
+    font-size: 75px;
+  }
+
+  .ha-about-intro h2 {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .ha-partner-card {
+    min-height: 100px;
+    padding: 7px;
+  }
+
+  .ha-about-image {
+    min-height: 0;
+  }
+
+  .ha-client-info span {
+    font-size: 16px;
+  }
+
+  .ha-client-info strong {
+    font-size: 22px;
+  }
+}

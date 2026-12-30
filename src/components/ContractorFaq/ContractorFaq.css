@@ -1,0 +1,237 @@
+.contractor-faq {
+  padding-block: clamp(48px, 6vw, 70px);
+  color: #0e1b2c;
+  margin-top: 270px;
+}
+
+.contractor-faq-container {
+  width: min(88%, 1405px);
+  margin-inline: auto;
+}
+
+.contractor-faq-layout {
+  width: 100%;
+}
+
+.contractor-faq-content {
+  width: 100%;
+}
+
+.contractor-faq-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(12px, 1.5vw, 22px);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.contractor-faq-message,
+.contractor-faq-icon,
+.contractor-faq-contact-arrow {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: #c5f7d6;
+}
+
+.contractor-faq-message {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+}
+
+.contractor-faq-header h2 {
+  margin: 0;
+  font-size: clamp(34px, 4vw, 70px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.contractor-faq-header h2 span {
+  display: inline-block;
+  color: #7441cf;
+}
+
+.contractor-faq-header h2 svg {
+  display: block;
+  width: 100%;
+  height: 0.18em;
+  margin-top: 0.03em;
+  fill: #abedaa;
+}
+
+.contractor-faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.contractor-faq-item {
+  border: 1px solid #dcd6e8;
+  border-radius: 18px;
+  background: white;
+  overflow: hidden;
+  transition:
+    background-color 260ms ease,
+    border-color 260ms ease;
+}
+
+.contractor-faq-item.is-open {
+  border-color: #d9cbf1;
+  background: #f2ebfc;
+}
+
+.contractor-faq-item h3 {
+  margin: 0;
+}
+
+.contractor-faq-question {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px clamp(14px, 2vw, 24px);
+  border-radius: 17px;
+  text-align: left;
+  cursor: pointer;
+  font-size: clamp(17px, 1.65vw, 24px);
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.contractor-faq-icon,
+.contractor-faq-contact-arrow {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #0e1b2c;
+  font-size: 16px;
+}
+
+.contractor-faq-item.is-open .contractor-faq-icon {
+  background: #7441cf;
+  color: white;
+}
+
+.contractor-faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 240ms ease;
+}
+
+.contractor-faq-item.is-open .contractor-faq-answer {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.contractor-faq-answer-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.contractor-faq-answer p {
+  margin: 0;
+  padding: 0 clamp(14px, 2vw, 24px) 18px;
+  color: #344158;
+  font-size: clamp(16px, 1.2vw, 19px);
+  line-height: 1.55;
+}
+
+.contractor-faq-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  margin-top: 55px;
+  text-align: center;
+}
+
+.contractor-faq-contact h3 {
+  max-width: 1050px;
+  margin: 0;
+  color: #111111;
+  font-size: clamp(20px, 2.2vw, 30px);
+  line-height: 1.25;
+  font-weight: 900;
+}
+
+.contractor-faq-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-width: 400px;
+  min-height: 65px;
+  padding: 9px 10px 9px 28px;
+  border-radius: 50px;
+  background: #7135df;
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.contractor-faq-button:hover {
+  background: #5e27c5;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(113, 53, 223, 0.25);
+}
+
+.contractor-faq-contact-arrow {
+  display: flex;
+  width: 46px;
+  height: 46px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: white;
+  color: #7135df;
+  transition: transform 0.3s ease;
+}
+
+.contractor-faq-contact-arrow svg {
+  width: 22px;
+  height: 22px;
+}
+
+.contractor-faq-button:hover .contractor-faq-contact-arrow {
+  transform: translateX(4px);
+}
+
+.contractor-faq :is(button, a):focus-visible {
+  outline: 2px solid #7441cf;
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .contractor-faq-container {
+    width: min(92%, 1405px);
+  }
+
+  .contractor-faq-contact {
+    gap: 28px;
+    margin-top: 40px;
+  }
+
+  .contractor-faq-button {
+    width: 100%;
+    min-width: 0;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contractor-faq-item,
+  .contractor-faq-answer {
+    transition: none;
+  }
+}

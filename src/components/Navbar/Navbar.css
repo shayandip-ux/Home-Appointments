@@ -146,7 +146,7 @@
   line-height: 1.5;
   white-space: nowrap;
   text-decoration: none;
-  text-shadow: 0 1px 4px #0e1b2c;
+  /* text-shadow: 0 1px 4px #0e1b2c; */
 }
 
 .ha-phone strong {

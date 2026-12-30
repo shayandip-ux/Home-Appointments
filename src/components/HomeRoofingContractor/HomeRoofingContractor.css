@@ -1,0 +1,334 @@
+.home-roofing-contractor {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: clamp(65px, 7vw, 110px) 0;
+  background: url("../../assets/lead-generation.png") center / cover no-repeat;
+  color: #111827;
+  overflow: hidden;
+}
+
+.home-roofing-contractor-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(270deg, #0e1b2cf5, #0e1b2cd9 38%, #0e1b2c99 52%, transparent 72%), linear-gradient(transparent 62%, #0e1b2c);
+}
+
+.home-roofing-contractor-container {
+  width: min(100% - 100px, 1600px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(40px, 5vw, 80px);
+}
+
+.home-roofing-contractor-content {
+  max-width: 720px;
+}
+
+.home-roofing-contractor-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+  margin-bottom: 35px;
+  color: #ffffff;
+  font-size: clamp(17px, 1.3vw, 21px);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.home-roofing-contractor-eyebrow::before {
+  content: "";
+  width: 85px;
+  height: 5px;
+  flex: none;
+  border-radius: 10px;
+  background: #7135df;
+}
+
+.home-roofing-contractor h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(32px, 3vw, 48px);
+  font-weight: 850;
+  line-height: 1.35;
+  letter-spacing: -1.5px;
+}
+
+.home-roofing-contractor h2 span {
+  color: #abedaa;
+}
+
+.home-roofing-contractor h2 sup {
+  color: #7135df;
+  font-size: 0.5em;
+  font-weight: 800;
+  vertical-align: super;
+  letter-spacing: 0;
+}
+
+.home-roofing-results-card {
+  width: 100%;
+  max-width: 620px;
+  margin-left: auto;
+  padding: 35px 45px 38px;
+  border: 1px solid #eeeeee;
+  border-bottom: 8px solid #7135df;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow:
+    0 12px 35px rgba(20, 20, 40, 0.09),
+    0 25px 50px rgba(113, 53, 223, 0.08);
+  text-align: center;
+}
+
+.home-roofing-results-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-roofing-results-icon img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.home-roofing-results-card h3 {
+  margin: 0 0 12px;
+  color: #111111;
+  font-size: clamp(19px, 1.6vw, 24px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.home-roofing-results-date {
+  margin: 0 0 20px;
+  color: #444444;
+  font-size: clamp(15px, 1.2vw, 18px);
+  line-height: 1.5;
+}
+
+.home-roofing-results-list {
+  width: 100%;
+  border-top: 1px solid #eeeeee;
+}
+
+.home-roofing-result-row {
+  display: grid;
+  grid-template-columns: 55px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 15px;
+  min-height: 75px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eeeeee;
+  text-align: left;
+}
+
+.home-roofing-result-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.home-roofing-result-icon img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.home-roofing-result-row strong {
+  color: #111827;
+  font-size: clamp(14px, 1.1vw, 17px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.home-roofing-result-value {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 15px;
+  border-radius: 30px;
+  background: #abedaa;
+  color: #111827;
+  font-size: clamp(15px, 1.2vw, 19px);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+@media (max-width: 1366px) {
+  .home-roofing-contractor-container {
+    width: calc(100% - 80px);
+    gap: 45px;
+  }
+
+  .home-roofing-results-card {
+    padding: 30px 30px 32px;
+  }
+
+  .home-roofing-contractor h2 {
+    font-size: clamp(30px, 3.2vw, 44px);
+  }
+}
+
+@media (max-width: 1024px) {
+  .home-roofing-contractor {
+    padding: 75px 0;
+  }
+
+  .home-roofing-contractor-container {
+    width: calc(100% - 50px);
+    gap: 30px;
+  }
+
+  .home-roofing-contractor h2 {
+    font-size: clamp(27px, 3.4vw, 36px);
+  }
+
+  .home-roofing-results-card {
+    padding: 25px 20px 28px;
+  }
+
+  .home-roofing-result-row {
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+    gap: 10px;
+  }
+
+  .home-roofing-result-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .home-roofing-result-icon img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .home-roofing-result-value {
+    padding: 6px 10px;
+  }
+}
+
+@media (max-width: 760px) {
+  .home-roofing-contractor {
+    padding: 55px 0;
+  }
+
+  .home-roofing-contractor-container {
+    width: calc(100% - 36px);
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .home-roofing-contractor-content {
+    max-width: 100%;
+  }
+
+  .home-roofing-contractor-eyebrow {
+    margin-bottom: 22px;
+  }
+
+  .home-roofing-contractor h2 {
+    font-size: clamp(28px, 7vw, 40px);
+    line-height: 1.3;
+    letter-spacing: -1px;
+  }
+
+  .home-roofing-results-card {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 28px 20px 30px;
+    border-radius: 14px;
+  }
+
+  .home-roofing-results-icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  .home-roofing-results-icon img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .home-roofing-results-card h3 {
+    font-size: 19px;
+  }
+
+  .home-roofing-results-date {
+    font-size: 14px;
+  }
+
+  .home-roofing-result-row {
+    grid-template-columns: 38px minmax(0, 1fr) auto;
+    gap: 8px;
+    min-height: 68px;
+  }
+
+  .home-roofing-result-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .home-roofing-result-icon img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .home-roofing-result-row strong {
+    font-size: 13px;
+  }
+
+  .home-roofing-result-value {
+    font-size: 14px;
+    padding: 6px 9px;
+  }
+}
+
+@media (max-width: 420px) {
+  .home-roofing-contractor-container {
+    width: calc(100% - 30px);
+  }
+
+  .home-roofing-contractor h2 {
+    font-size: 27px;
+  }
+
+  .home-roofing-results-card {
+    padding: 25px 13px;
+  }
+
+  .home-roofing-result-row {
+    grid-template-columns: 32px minmax(0, 1fr) auto;
+    gap: 6px;
+  }
+
+  .home-roofing-result-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .home-roofing-result-icon img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .home-roofing-result-row strong {
+    font-size: 12px;
+  }
+
+  .home-roofing-result-value {
+    font-size: 13px;
+    padding: 5px 8px;
+  }
+}

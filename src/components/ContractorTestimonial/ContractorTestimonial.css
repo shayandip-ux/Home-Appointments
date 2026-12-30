@@ -1,0 +1,516 @@
+/* =========================================
+   MAIN SECTION
+========================================= */
+
+.contractor-testimonial {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 45px 0 55px;
+
+  background-image: url("../../assets/testimonial-background.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* BACKGROUND OVERLAY */
+
+.contractor-testimonial::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: rgba(10, 17, 25, 0.68);
+
+  pointer-events: none;
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.contractor-testimonial-container {
+  position: relative;
+  width: min(100% - 100px, 1500px);
+  margin: 0 auto;
+  bottom: -300px;
+  margin-top: -280px;
+}
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.contractor-testimonial-header {
+  max-width: 1000px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.contractor-testimonial-header h2 {
+  margin: 0 0 18px;
+  color: #ffffff;
+
+  font-size: clamp(26px, 2.6vw, 36px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.8px;
+}
+
+.contractor-testimonial-header p {
+  max-width: 950px;
+  margin: 0 auto;
+
+  color: #ffffff;
+  font-size: clamp(15px, 1.3vw, 20px);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* =========================================
+   TESTIMONIAL SLIDER
+========================================= */
+
+.contractor-testimonial-slider {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  padding: 8px 0 18px;
+}
+
+.contractor-testimonial-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* =========================================
+   TESTIMONIAL CARD
+========================================= */
+
+.contractor-testimonial-card {
+  position: relative;
+
+  flex: 0 0 calc((100% - 36px) / 3);
+  min-width: 0;
+
+  scroll-snap-align: start;
+
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+
+  transition:
+    transform 350ms ease,
+    box-shadow 350ms ease;
+}
+
+/* CARD HOVER */
+
+@media (hover: hover) {
+  .contractor-testimonial-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.14);
+  }
+}
+
+/* =========================================
+   CONTRACTOR IMAGE
+========================================= */
+
+.contractor-testimonial-image {
+  width: 100%;
+
+  /* Increased image height */
+  height: clamp(350px, 29vw, 430px);
+
+  padding: 10px;
+
+  background: #ffffff;
+
+  overflow: hidden;
+
+  border-radius: 10px;
+}
+
+.contractor-testimonial-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  /* Maintain image quality and reduce cropping */
+  object-fit: cover;
+  object-position: center top;
+
+  border-radius: 6px;
+
+  transition: transform 400ms ease;
+}
+
+/* IMAGE HOVER */
+
+.contractor-testimonial-card:hover .contractor-testimonial-image img {
+  transform: scale(1.025);
+}
+
+/* =========================================
+   CONTRACTOR INFORMATION
+========================================= */
+
+.contractor-testimonial-info {
+  padding: 0 18px 18px;
+}
+
+.contractor-testimonial-info h3 {
+  margin: 0 0 8px;
+
+  color: #7135df;
+
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.contractor-testimonial-info span {
+  display: block;
+
+  color: #171717;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* =========================================
+   PLUS / CLOSE BUTTON
+========================================= */
+
+.contractor-testimonial-plus {
+  position: absolute;
+
+  right: 20px;
+
+  /* Updated according to image height */
+  top: calc(clamp(350px, 29vw, 430px) - 27px);
+
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+
+  border: none;
+  border-radius: 3px;
+
+  background: #080808;
+  color: #ffffff;
+
+  cursor: pointer;
+  z-index: 2;
+
+  transition:
+    background-color 250ms ease,
+    transform 300ms ease;
+}
+
+.contractor-testimonial-plus:hover {
+  background: #7135df;
+  transform: scale(1.1);
+}
+
+.contractor-testimonial-plus span {
+  position: absolute;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition:
+    opacity 250ms ease,
+    transform 300ms ease;
+}
+
+.testimonial-icon-plus {
+  opacity: 1;
+  transform: rotate(0deg);
+}
+
+.testimonial-icon-close {
+  opacity: 0;
+  transform: rotate(-90deg);
+}
+
+.contractor-testimonial-card.is-expanded .testimonial-icon-plus {
+  opacity: 0;
+  transform: rotate(90deg);
+}
+
+.contractor-testimonial-card.is-expanded .testimonial-icon-close {
+  opacity: 1;
+  transform: rotate(0deg);
+}
+
+.contractor-testimonial-plus:focus-visible {
+  outline: 2px solid #7135df;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   SMOOTH TESTIMONIAL EXPANSION
+========================================= */
+
+.contractor-testimonial-details {
+  display: grid;
+
+  grid-template-rows: 0fr;
+
+  opacity: 0;
+
+  margin: 0 15px;
+  padding: 0 14px;
+
+  background: #f7f7f7;
+
+  border-left: 3px solid #7135df;
+  border-radius: 4px;
+
+  transition:
+    grid-template-rows 400ms ease,
+    opacity 300ms ease,
+    margin 400ms ease,
+    padding 400ms ease;
+}
+
+.contractor-testimonial-details.is-expanded {
+  grid-template-rows: 1fr;
+
+  opacity: 1;
+
+  margin-bottom: 18px;
+  padding: 14px;
+}
+
+.contractor-testimonial-details-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.contractor-testimonial-details p {
+  margin: 0;
+
+  color: #333333;
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   BOTTOM NAVIGATION
+========================================= */
+
+.contractor-testimonial-navigation {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  margin-top: 28px;
+}
+
+.contractor-testimonial-divider {
+  flex: 1;
+  height: 1px;
+  background: #abedaa;
+}
+
+.contractor-testimonial-arrows {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+.contractor-testimonial-arrows button {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #abedaa;
+  color: #ffffff;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition:
+    background 250ms ease,
+    transform 250ms ease;
+}
+
+.contractor-testimonial-arrows button:hover {
+  background: #5e27c5;
+  transform: scale(1.08);
+}
+
+.contractor-testimonial-arrows button:focus-visible {
+  outline: 2px solid #abedaa;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .contractor-testimonial-container {
+    width: calc(100% - 70px);
+  }
+
+  .contractor-testimonial-card {
+    flex-basis: calc((100% - 18px) / 2);
+  }
+
+  .contractor-testimonial-image {
+    height: 380px;
+  }
+
+  .contractor-testimonial-plus {
+    top: 345px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .contractor-testimonial {
+    padding: 45px 0;
+  }
+
+  .contractor-testimonial-container {
+    width: calc(100% - 40px);
+  }
+
+  .contractor-testimonial-header {
+    margin-bottom: 35px;
+  }
+
+  .contractor-testimonial-header h2 {
+    font-size: 27px;
+  }
+
+  .contractor-testimonial-header p {
+    font-size: 15px;
+  }
+
+  .contractor-testimonial-card {
+    flex-basis: 75%;
+  }
+
+  .contractor-testimonial-image {
+    height: 350px;
+  }
+
+  .contractor-testimonial-plus {
+    top: 315px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .contractor-testimonial {
+    padding: 40px 0;
+  }
+
+  .contractor-testimonial-container {
+    width: calc(100% - 30px);
+  }
+
+  .contractor-testimonial-header {
+    margin-bottom: 28px;
+  }
+
+  .contractor-testimonial-header h2 {
+    font-size: 23px;
+    line-height: 1.35;
+  }
+
+  .contractor-testimonial-header p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .contractor-testimonial-card {
+    flex-basis: 88%;
+  }
+
+  .contractor-testimonial-image {
+    height: 320px;
+  }
+
+  .contractor-testimonial-plus {
+    top: 285px;
+
+    width: 45px;
+    height: 45px;
+  }
+
+  .contractor-testimonial-info {
+    padding: 0 15px 16px;
+  }
+
+  .contractor-testimonial-info h3 {
+    font-size: 22px;
+  }
+
+  .contractor-testimonial-navigation {
+    margin-top: 20px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .contractor-testimonial-slider {
+    scroll-behavior: auto;
+  }
+
+  .contractor-testimonial-card,
+  .contractor-testimonial-image img,
+  .contractor-testimonial-plus,
+  .contractor-testimonial-plus span,
+  .contractor-testimonial-details,
+  .contractor-testimonial-arrows button {
+    transition: none !important;
+  }
+}

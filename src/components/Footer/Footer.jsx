@@ -23,7 +23,7 @@ function Footer() {
     <footer className="site-footer">
       <div className="site-footer-main">
         <div className="site-footer-brand">
-          <a href="#home"><img src={logo} alt="Home Appointments" loading="lazy" /></a>
+          <a href="/"><img src={logo} alt="Home Appointments" loading="lazy" /></a>
           <p>Connecting homeowners with local contractors since 2009.</p>
         </div>
 

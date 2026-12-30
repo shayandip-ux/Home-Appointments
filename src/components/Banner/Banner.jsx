@@ -10,8 +10,8 @@ import kitchenIcon from "../../assets/kitchen.png";
 import gutterIcon from "../../assets/gutter.png";
 import energyIcon from "../../assets/energy.png";
 import groundIcon from "../../assets/ground.png";
-import googleIcon from "../../assets/search.png";
-import stars from "../../assets/star.png";
+// import googleIcon from "../../assets/search.png";
+// import stars from "../../assets/star.png";
 import "./Banner.css";
 
 const services = [
@@ -72,7 +72,7 @@ function Banner({ onEntranceComplete }) {
           ))}
         </ul>
         <div className="banner-actions">
-          <div className="banner-rating">
+          {/* <div className="banner-rating">
             <img className="rating-logo" src={googleIcon} alt="Google" />
             <div>
               <div className="rating-score">
@@ -81,7 +81,7 @@ function Banner({ onEntranceComplete }) {
               </div>
               <span>3,726 Google Reviews</span>
             </div>
-          </div>
+          </div> */}
           <button onClick={() => picker.current.showModal()} aria-haspopup="dialog">
             Get My Free Quote <PiArrowRightBold aria-hidden="true" />
           </button>

@@ -31,7 +31,7 @@ function Navbar() {
     <header className="ha-header">
       <nav className="ha-navbar" aria-label="Main navigation">
         {/* Logo */}
-        <a href="#home" className="ha-logo" onClick={closeMenu}>
+        <a href="/" className="ha-logo" onClick={closeMenu}>
           <img src={logo} alt="" className="ha-logo-icon" />
         </a>
 
@@ -49,7 +49,7 @@ function Navbar() {
         <div id="ha-navigation" className={`ha-nav-content ${menuOpen ? "menu-open" : ""}`}>
           <ul className="ha-nav-links">
             <li>
-              <a href="#home" onClick={closeMenu}>
+              <a href="/" onClick={closeMenu}>
                 <PiHouseBold aria-hidden="true" /> Home
               </a>
             </li>
@@ -61,7 +61,7 @@ function Navbar() {
             </li>
 
             <li>
-              <a href="#professionals" onClick={closeMenu}>
+              <a href="/contractor" onClick={closeMenu}>
                 <PiToolboxBold aria-hidden="true" /> I'm A Home Services Pro
               </a>
             </li>

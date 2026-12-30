@@ -1,8 +1,8 @@
 ﻿import { useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { PiArrowRightBold, PiPlusBold, PiXBold } from "react-icons/pi";
-import roofing from "../../assets/about-first-right.avif";
-import flooring from "../../assets/about-second-right.png";
+import bath from "../../assets/bathroom-renovation.png";
+import kitchen from "../../assets/kitchen-service.png";
 import "./AboutUs.css";
 
 function CompanyHeading() {
@@ -60,40 +60,39 @@ function AboutUs({ ready = true, onEntranceComplete }) {
   useLayoutEffect(() => {
     const section = sectionRef.current;
     const media = gsap.matchMedia();
-    media.add("(prefers-reduced-motion: no-preference)", () => {
-      if (!ready) {
-        gsap.set(section, { autoAlpha: 0 });
-        return;
-      }
+    media.add(
+      "(prefers-reduced-motion: no-preference)",
+      () => {
+        if (!ready) {
+          gsap.set(section, { autoAlpha: 0 });
+          return;
+        }
 
-      const entrance = gsap.timeline({
-        paused: true,
-        onComplete: () => onEntranceComplete?.(),
-        defaults: {
-          autoAlpha: 0,
-          duration: 0.85,
-          ease: "power3.out",
-          clearProps: "transform,opacity,visibility",
-        },
-      });
-      entrance
-        .from(".company-title", { x: -32 })
-        .from(".company-line", { scaleX: 0, transformOrigin: "left center", clearProps: "transform,transformOrigin,opacity,visibility" }, 0.18)
-        .from(".company-header p", { y: 24 }, 0.35)
-        .from(".company-stats li", { x: -24, stagger: 0.2 }, 0.55)
-        .from(".company-sketch", { y: 18 }, 0.65)
-        .from(".company-project:last-of-type", { y: 36 }, 0.8)
-        .from(".company-project:first-of-type", { y: 36 }, 1.05)
-        .from(".company-call, .company-collage figcaption", { y: 16 }, 1.25);
+        const entrance = gsap.timeline({
+          paused: true,
+          onComplete: () => onEntranceComplete?.(),
+          defaults: {
+            autoAlpha: 0,
+            duration: 0.85,
+            ease: "power3.out",
+            clearProps: "transform,opacity,visibility",
+          },
+        });
+        entrance.from(".company-title", { x: -32 }).from(".company-line", { scaleX: 0, transformOrigin: "left center", clearProps: "transform,transformOrigin,opacity,visibility" }, 0.18).from(".company-header p", { y: 24 }, 0.35).from(".company-stats li", { x: -24, stagger: 0.2 }, 0.55).from(".company-sketch", { y: 18 }, 0.65).from(".company-project:last-of-type", { y: 36 }, 0.8).from(".company-project:first-of-type", { y: 36 }, 1.05).from(".company-call, .company-collage figcaption", { y: 16 }, 1.25);
 
-      const observer = new IntersectionObserver(([entry]) => {
-        if (!entry.isIntersecting) return;
-        observer.disconnect();
-        entrance.play();
-      }, { rootMargin: "0px 0px -10% 0px" });
-      observer.observe(section);
-      return () => observer.disconnect();
-    }, section);
+        const observer = new IntersectionObserver(
+          ([entry]) => {
+            if (!entry.isIntersecting) return;
+            observer.disconnect();
+            entrance.play();
+          },
+          { rootMargin: "0px 0px -10% 0px" },
+        );
+        observer.observe(section);
+        return () => observer.disconnect();
+      },
+      section,
+    );
     return () => media.revert();
   }, [ready, onEntranceComplete]);
 
@@ -167,14 +166,14 @@ function AboutUs({ ready = true, onEntranceComplete }) {
               <path d="M78 125V84h28v41m16-43h21v21h-21zM23 125V97m-10 10 10 10 11-11" />
             </g>
           </svg>
-          <ProjectPhoto name="Roofing" src={roofing} alt="Dark metal roof on a timber home">
+          <ProjectPhoto name="Bath" src={bath} alt="Dark metal roof on a timber home">
             <li>Note the age and material of your roof, if you know them.</li>
             <li>Describe any leaks and when you first noticed them.</li>
             <li>Ask whether the quote includes removal, cleanup and a warranty.</li>
           </ProjectPhoto>
-          <ProjectPhoto name="Flooring" src={flooring} alt="Gloved hands fitting a wooden floorboard">
+          <ProjectPhoto name="Kitchen" src={kitchen} alt="Gloved hands fitting a wooden floorboard">
             <li>List the rooms and their approximate dimensions.</li>
-            <li>Describe your current flooring and the material you want.</li>
+            <li>Describe your current kitchen and the material you want.</li>
             <li>Ask whether the price includes removal, subfloor preparation and trim.</li>
           </ProjectPhoto>
           <figcaption>Select a photo for questions to ask before you request a quote.</figcaption>

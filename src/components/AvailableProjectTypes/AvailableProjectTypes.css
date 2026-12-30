@@ -1,0 +1,674 @@
+/* =========================================
+   MAIN SECTION
+========================================= */
+
+.available-project-types {
+  width: 100%;
+  padding: clamp(65px, 7vw, 100px) 0;
+  background: #ffffff;
+  color: #111827;
+  overflow: hidden;
+}
+
+.available-project-container {
+  width: min(100% - 100px, 1600px);
+  margin: 0 auto;
+}
+
+/* =========================================
+   COMMON GREEN LINE
+========================================= */
+
+.available-project-line {
+  display: block;
+  width: 75px;
+  height: 5px;
+  margin: 0 auto 20px;
+  border-radius: 10px;
+  background: #7135df;
+}
+
+/* =========================================
+   PROJECT HEADER
+========================================= */
+
+.available-project-header {
+  max-width: 950px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.available-project-header h2,
+.exclusive-period-header h2 {
+  margin: 0 0 20px;
+  color: #0e1b2c;
+  font-size: clamp(34px, 3.5vw, 50px);
+  font-weight: 850;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.available-project-header h2 span,
+.exclusive-period-header h2 span {
+  color: #7135df;
+}
+
+.available-project-header > p {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #454545;
+  font-size: clamp(16px, 1.35vw, 20px);
+  line-height: 1.7;
+}
+
+/* =========================================
+   PROJECT TYPE GRID
+========================================= */
+
+.project-types-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1590px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   PROJECT CARD
+========================================= */
+
+.project-type-card {
+  position: relative;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 20px 12px 12px;
+
+  background: #ffffff;
+
+  border: 1px solid #e8e3f3;
+  border-bottom: 5px solid #7135df;
+  border-radius: 18px;
+
+  box-shadow: 0 10px 25px rgba(17, 24, 39, 0.05);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.project-type-card:hover {
+  transform: translateY(-7px);
+
+  border-color: #abedaa;
+  border-bottom-color: #7135df;
+
+  box-shadow: 0 18px 35px rgba(113, 53, 223, 0.12);
+}
+
+/* =========================================
+   PROJECT ICON
+========================================= */
+
+.project-type-icon {
+  width: 85px;
+  height: 85px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  margin-bottom: 12px;
+
+  border-radius: 50%;
+
+  background: #f3edff;
+}
+
+.project-type-icon img {
+  display: block;
+
+  width: 55px;
+  height: 55px;
+
+  object-fit: contain;
+}
+
+/* =========================================
+   PROJECT TITLE
+========================================= */
+
+.project-type-card h3 {
+  min-height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 0 15px;
+
+  color: #0e1b2c;
+
+  font-size: clamp(16px, 1.3vw, 21px);
+  font-weight: 800;
+  line-height: 1.25;
+
+  text-align: center;
+}
+
+/* =========================================
+   PROJECT IMAGE
+========================================= */
+
+.project-type-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f0f0f0;
+}
+
+.project-type-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.project-type-card:hover .project-type-image img {
+  transform: scale(1.06);
+}
+
+/* =========================================
+   EXCLUSIVE PERIOD SECTION
+========================================= */
+
+.exclusive-period-section {
+  margin-top: 85px;
+}
+
+/* =========================================
+   EXCLUSIVE HEADER
+========================================= */
+
+.exclusive-period-header {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.exclusive-period-header h2 {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   EXCLUSIVE BENEFITS GRID
+========================================= */
+
+.exclusive-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1550px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   BENEFIT CARD
+========================================= */
+
+.exclusive-benefit-card {
+  min-width: 0;
+  min-height: 145px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 22px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2d5fa;
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(113, 53, 223, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.exclusive-benefit-card:hover {
+  transform: translateY(-5px);
+
+  border-color: #7135df;
+
+  box-shadow: 0 15px 35px rgba(113, 53, 223, 0.12);
+}
+
+/* =========================================
+   BENEFIT ICON
+========================================= */
+
+.exclusive-benefit-icon {
+  width: 70px;
+  height: 70px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background: #7135df;
+}
+
+.exclusive-benefit-icon img {
+  display: block;
+
+  width: 42px;
+  height: 42px;
+
+  object-fit: contain;
+}
+
+/* =========================================
+   BENEFIT DIVIDER
+========================================= */
+
+.exclusive-benefit-divider {
+  width: 2px;
+  height: 55px;
+
+  flex-shrink: 0;
+
+  background: #abedaa;
+}
+
+/* =========================================
+   BENEFIT DESCRIPTION
+========================================= */
+
+.exclusive-benefit-card p {
+  margin: 0;
+
+  color: #0e1b2c;
+
+  font-size: clamp(14px, 1.1vw, 17px);
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+/* =========================================
+   CONSULTATION BUTTON
+========================================= */
+
+.available-project-footer {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 45px;
+}
+
+.available-project-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  min-width: 400px;
+  min-height: 65px;
+
+  padding: 9px 10px 9px 28px;
+
+  border-radius: 50px;
+
+  background: #7135df;
+  color: #ffffff;
+
+  font-size: 16px;
+  font-weight: 800;
+
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.available-project-btn:hover {
+  background: #5e27c5;
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(113, 53, 223, 0.25);
+}
+
+.available-project-btn-icon {
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+  color: #7135df;
+
+  transition: transform 0.3s ease;
+}
+
+.available-project-btn-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.available-project-btn:hover .available-project-btn-icon {
+  transform: translateX(4px);
+}
+
+.available-project-btn:focus-visible {
+  outline: 3px solid #abedaa;
+  outline-offset: 5px;
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1366px) {
+  .available-project-container {
+    width: calc(100% - 80px);
+  }
+
+  .project-types-grid {
+    gap: 18px;
+  }
+
+  .project-type-card {
+    padding: 18px 10px 10px;
+  }
+
+  .exclusive-benefits-grid {
+    gap: 18px;
+  }
+
+  .exclusive-benefit-card {
+    padding: 18px;
+    gap: 14px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .available-project-types {
+    padding: 75px 0;
+  }
+
+  .available-project-container {
+    width: calc(100% - 50px);
+  }
+
+  .project-types-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .project-type-icon {
+    width: 75px;
+    height: 75px;
+  }
+
+  .project-type-icon img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .project-type-image {
+    height: 130px;
+  }
+
+  .exclusive-period-section {
+    margin-top: 65px;
+  }
+
+  .exclusive-benefits-grid {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+  }
+
+  .exclusive-benefit-card {
+    min-height: 110px;
+  }
+
+  .exclusive-benefit-card p {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+  .available-project-types {
+    padding: 60px 0;
+  }
+
+  .available-project-container {
+    width: calc(100% - 36px);
+  }
+
+  .available-project-header {
+    margin-bottom: 35px;
+  }
+
+  .available-project-header h2,
+  .exclusive-period-header h2 {
+    font-size: clamp(29px, 7vw, 40px);
+    letter-spacing: -1px;
+  }
+
+  .available-project-header > p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* TWO COLUMN PROJECT GRID */
+
+  .project-types-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .project-type-card:last-child {
+    grid-column: 1 / -1;
+    width: calc((100% - 15px) / 2);
+    justify-self: center;
+  }
+
+  .project-type-card {
+    padding: 16px 10px 10px;
+    border-radius: 14px;
+  }
+
+  .project-type-icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  .project-type-icon img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .project-type-card h3 {
+    min-height: 42px;
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .project-type-image {
+    height: 105px;
+    border-radius: 9px;
+  }
+
+  /* EXCLUSIVE SECTION */
+
+  .exclusive-period-section {
+    margin-top: 55px;
+  }
+
+  .exclusive-period-header {
+    margin-bottom: 25px;
+  }
+
+  .exclusive-benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .exclusive-benefit-card {
+    min-height: 105px;
+    padding: 16px;
+    gap: 15px;
+    border-radius: 13px;
+  }
+
+  .exclusive-benefit-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 13px;
+  }
+
+  .exclusive-benefit-icon img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .exclusive-benefit-divider {
+    height: 45px;
+  }
+
+  .exclusive-benefit-card p {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  /* CTA */
+
+  .available-project-footer {
+    margin-top: 35px;
+  }
+
+  .available-project-btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 60px;
+
+    padding: 8px 9px 8px 18px;
+
+    font-size: 13px;
+  }
+
+  .available-project-btn-icon {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+  .available-project-container {
+    width: calc(100% - 30px);
+  }
+
+  .project-types-grid {
+    gap: 12px;
+  }
+
+  .project-type-card {
+    padding: 14px 8px 8px;
+  }
+
+  .project-type-icon {
+    width: 62px;
+    height: 62px;
+  }
+
+  .project-type-icon img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .project-type-card h3 {
+    font-size: 14px;
+  }
+
+  .project-type-image {
+    height: 90px;
+  }
+
+  .exclusive-benefit-card {
+    padding: 13px;
+    gap: 11px;
+  }
+
+  .exclusive-benefit-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .exclusive-benefit-icon img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .exclusive-benefit-card p {
+    font-size: 13px;
+  }
+
+  .available-project-btn {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .project-type-card,
+  .project-type-image img,
+  .exclusive-benefit-card,
+  .available-project-btn,
+  .available-project-btn-icon {
+    transition: none !important;
+  }
+}
